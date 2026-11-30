@@ -1,380 +1,130 @@
 [
  {
-  "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-  "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+  "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
+  "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-11-28T00:00:00+00:00",
-  "desc": "“Given my age, I never make a major new purchase without thinking about the future.”",
+  "date": "2026-11-30T17:30:00+00:00",
+  "desc": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "JPMorgan Plans a Private Club for Well-Heeled Clients in a 1930s Branch",
-  "link": "https://www.wsj.com/finance/banking/jpmorgan-plans-a-private-club-for-well-heeled-clients-in-a-1930s-branch-c609a03c?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-11-28T00:00:00+00:00",
-  "desc": "The mansion-like historic structure is being renovated for lounges and a dining room, kitchen and bar, city documents show.",
+  "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
+  "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-11-30T17:26:00+00:00",
+  "desc": "Marvell and Credo have made very different bets on chip connectivity within data centers.",
   "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Citigroup’s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks",
-  "link": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-11-28T00:00:00+00:00",
-  "desc": "Several London-based executives are leaving the bank, and a top risk official is overseeing the cleanup from the trading hub.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Los valores más expuestos a las elecciones del 29-N",
-  "link": "https://www.expansion.com/inversion/2026/11/28/valores-expuestos-elecciones-29-n.html",
-  "source": "Expansión",
-  "date": "2026-11-27T23:51:19+00:00",
-  "desc": "Los bancos, las eléctricas, las inmobiliarias junto a compañías como Indra y Telefónica están en el radar de los inversores por el efecto que las decisiones políticas puede tener en sus cotizaciones. Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "El Nasdaq y los ETF tienen la llave del rebote del bitcoin",
-  "link": "https://www.expansion.com/mercados/criptomonedas/2026/11/28/nasdaq-etf-llave-rebote-bitcoin.html",
-  "source": "Expansión",
-  "date": "2026-11-27T23:36:56+00:00",
-  "desc": "Las dudas en torno a la IA, las salidas de los ETF de bitcoin, la menor liquidez y las mayores expectativas de subidas de tipos de interés han pasado factura al bitcoin. Leer",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cb",
+  "cat": "cm",
   "imp": "medium"
  },
  {
-  "title": "La IA, en la encrucijada en Bolsa",
-  "link": "https://www.expansion.com/mercados/2026/11/28/ia-encrucijada-bolsa.html",
+  "title": "Puig, Amadeus e IAG se disparan e impulsan al Ibex cerca del 4% en noviembre",
+  "link": "https://www.expansion.com/inversion/2026/11/30/puig-amadeus-e-iag-disparan-e-impulsan-ibex-cerca-4-noviembre.html",
   "source": "Expansión",
-  "date": "2026-11-27T23:36:35+00:00",
-  "desc": "Las cotizaciones de las grandes compañías del sector han rebotado desde los mínimos del mes de noviembre, pero persisten las dudas sobre si habrá demanda para una oferta cada vez mayor. Leer",
-  "ccs": [],
+  "date": "2026-11-30T17:17:15+00:00",
+  "desc": "En un mes agitado por el sector tecnológico en el resto de bolsas, la española es de las mejores y se recupera del castigo del 6,6% sufrido en los dos meses anteriores con ayuda de bancos y eléctricas. El Ibex avanza un",
+  "ccs": [
+   "ES"
+  ],
   "cat": "eq",
-  "imp": "low"
+  "imp": "high"
  },
  {
-  "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-  "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+  "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+  "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+  "source": "CNBC",
+  "date": "2026-11-30T17:16:12+00:00",
+  "desc": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
+  "ccs": [],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
+  "link": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-11-27T23:30:00+00:00",
-  "desc": "Doing nothing and maintaining an even temperament is often the work of gods.",
+  "date": "2026-11-30T17:11:00+00:00",
+  "desc": "Palantir is among the most notable AI gainers, with its shares vastly outperforming the S&P 500 in the years since ChatGPT burst onto the scene.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+  "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+  "source": "CNBC",
+  "date": "2026-11-30T17:10:57+00:00",
+  "desc": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
   "ccs": [],
   "cat": "tc",
   "imp": "medium"
  },
  {
-  "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-  "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-11-27T23:15:00+00:00",
-  "desc": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
+  "title": "The US financial system needs updating for the AI revolution",
+  "link": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+  "source": "Financial Times",
+  "date": "2026-11-30T17:04:52+00:00",
+  "desc": "It is increasingly clear that we need to devise new checks and balances to provide safety while protecting innovation",
   "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Accenture buys majority stake in Volkswagen-backed engineering group",
+  "link": "https://www.ft.com/content/fadfdf44-69c4-40e7-8bc5-5b2c92166490?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-11-30T17:01:41+00:00",
+  "desc": "Acquisition is latest by 800,000-person consulting firm, which plans to integrate its AI into German business",
+  "ccs": [
+   "DE"
+  ],
   "cat": "ma",
   "imp": "medium"
  },
  {
-  "title": "OpenAI countersues Apple for stealing trade secrets",
-  "link": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-11-27T23:00:08+00:00",
-  "desc": "The ChatGPT maker also accuses the tech giant of ‘coercing and threatening’ suppliers who work with both companies, as legal battle escalates",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Comprar cuando nadie quiere hacerlo",
-  "link": "https://www.expansion.com/mercados/2026/11/27/comprar-nadie-quiere-hacerlo.html",
-  "source": "Expansión",
-  "date": "2026-11-27T22:47:05+00:00",
-  "desc": "Los inversores minoristas han vendido ETF de tecnología al ritmo más rápido de la historia. Leer",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "S&P cuts France outlook to negative",
-  "link": "https://www.ft.com/content/4e16110a-9604-4455-8557-4edece5df01a?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-11-27T22:45:36+00:00",
-  "desc": "Rating agency says political instability will make it harder for the country to tackle its public deficit",
-  "ccs": [
-   "FR"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-  "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-  "source": "CNBC",
-  "date": "2026-11-27T22:00:57+00:00",
-  "desc": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-  "ccs": [],
-  "cat": "inf",
-  "imp": "medium"
- },
- {
-  "title": "Tech Stocks Jump as Investors Take a Break From AI Jitters",
-  "link": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-11-27T21:16:00+00:00",
-  "desc": "The Nasdaq composite finished its best week since April, while the Dow and S&P 500 also ended the week strong.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-  "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
+  "title": "These were the worst-performing stocks during a November marked by market mood swings",
+  "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-11-27T20:16:00+00:00",
-  "desc": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "high"
- },
- {
-  "title": "US tech stocks rise in latest market swing",
-  "link": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-11-27T20:08:09+00:00",
-  "desc": "All-powerful AI trade has been eclipsed by wild moves in a market struggling to price future earnings",
-  "ccs": [],
-  "cat": "er",
-  "imp": "medium"
- },
- {
-  "title": "Coming next year: Medicare Advantage plans without drug coverage for almost 640,000 people and fewer choices for the rest",
-  "link": "https://www.marketwatch.com/story/coming-next-year-medicare-advantage-plans-without-drug-coverage-for-almost-640-000-people-and-fewer-choices-for-the-rest-25242d69?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-11-27T19:55:00+00:00",
-  "desc": "Medicare Advantage is starting to lose its all-in-one benefit.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "The warnings behind this week’s stock-market rally",
-  "link": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-11-27T18:40:00+00:00",
-  "desc": "Also in Weekend Reads: Important tips for Medicare enrollment, how to spot online shopping scams and marital advice from The Moneyist.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Trump’s Nvidia intervention has a cost for US stocks",
-  "link": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-11-27T18:26:25+00:00",
-  "desc": "Political meddling has already rubbed some of the gloss off the dollar and US Treasuries. Now it is hitting equities",
-  "ccs": [
-   "US"
-  ],
-  "cat": "bd",
-  "imp": "medium"
- },
- {
-  "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-  "link": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-  "source": "CNBC",
-  "date": "2026-11-27T18:24:06+00:00",
-  "desc": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-  "link": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-  "source": "CNBC",
-  "date": "2026-11-27T18:20:32+00:00",
-  "desc": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "high"
- },
- {
-  "title": "AI and the decryption nightmare",
-  "link": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-11-27T18:18:27+00:00",
-  "desc": "New breakthroughs call for faster upgrades to security, not panic",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Can AI crack encryption?",
-  "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-11-27T18:16:51+00:00",
-  "desc": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "12 days of sardines and Croc charms: Are Advent calendars getting out of control?",
-  "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-11-27T17:04:00+00:00",
-  "desc": "Luxury Advent calendars in particular — which can run hundreds of dollars — have seen a spike in sales. Here’s why.",
-  "ccs": [],
-  "cat": "fx",
-  "imp": "medium"
- },
- {
-  "title": "Mélenchon takes aim at Germany in Berlin campaign stop",
-  "link": "https://www.ft.com/content/6689598a-47f2-41b3-92d7-e5c234914c5b?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-11-27T16:45:39+00:00",
-  "desc": "Far-left presidential candidate has increased his attacks on France’s neighbour and closest ally",
-  "ccs": [
-   "DE",
-   "FR"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Wave of cyber incidents rattles western economies",
-  "link": "https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-11-27T16:19:21+00:00",
-  "desc": "UK Department for Work and Pensions, Fifa and the US Treasury among institutions hit by outages as concerns grow over threat from AI",
-  "ccs": [
-   "US",
-   "GB"
-  ],
-  "cat": "bd",
-  "imp": "medium"
- },
- {
-  "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-  "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-11-27T16:00:00+00:00",
-  "desc": "“Retirement is a financial status, not an age.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-  "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-  "source": "CNBC",
-  "date": "2026-11-27T15:52:00+00:00",
-  "desc": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
-  "ccs": [],
-  "cat": "rg",
-  "imp": "medium"
- },
- {
-  "title": "'The Traitors' ended with a $246,300 prize—here's who won and what they told us about spending it",
-  "link": "https://www.cnbc.com/make-it/2026/11/27/the-traitors-ends-with-246300-prize-heres-how-much-goes-to-taxes.html",
-  "source": "CNBC",
-  "date": "2026-11-27T15:49:29+00:00",
-  "desc": "Winning prize money can come with some big financial decisions, including how much to set aside for taxes.",
-  "ccs": [
-   "KR"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-  "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-11-27T15:45:00+00:00",
-  "desc": "“My wife stopped working outside the home in 1970.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-  "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-11-27T15:30:00+00:00",
-  "desc": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Private-Equity Firms Have a Surprising New Source for Debt: the Nordic Bond Market",
-  "link": "https://www.wsj.com/finance/investing/private-equity-firms-have-a-surprising-new-source-for-debt-the-nordic-bond-market-24163a71?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-11-27T15:30:00+00:00",
-  "desc": "Fast closings and minimal paperwork make Scandinavian financing an unexpectedly attractive alternative to the U.S.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "bd",
-  "imp": "medium"
- },
- {
-  "title": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts",
-  "link": "https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html",
-  "source": "CNBC",
-  "date": "2026-11-27T14:12:55+00:00",
-  "desc": "EU leaders failed to break a deadlock over the bloc’s budget, with talks set to resume in December as a key deadline looms.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-  "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-  "source": "CNBC Markets",
-  "date": "2026-11-27T13:29:43+00:00",
-  "desc": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-  "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-  "source": "CNBC",
-  "date": "2026-11-27T13:21:56+00:00",
-  "desc": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
+  "date": "2026-11-30T17:00:00+00:00",
+  "desc": "The month also had its share of winners among the S&P 500, led by AppLovin’s 81% gain.",
   "ccs": [
    "US"
   ],
   "cat": "eq",
-  "imp": "high"
+  "imp": "low"
  },
  {
-  "title": "New car prices are at a record high. Here's where to look for deals",
-  "link": "https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html",
+  "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+  "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
   "source": "CNBC",
-  "date": "2026-11-27T13:15:01+00:00",
-  "desc": "While the average price of a new car hit $51,109 in October, according to Kelley Blue Book, many buyers are spending far less on their purchase. Here's how.",
+  "date": "2026-11-30T16:50:21+00:00",
+  "desc": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+  "ccs": [
+   "SA"
+  ],
+  "cat": "en_",
+  "imp": "medium"
+ },
+ {
+  "title": "This is how the AI boom could end badly",
+  "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-11-30T16:44:00+00:00",
+  "desc": "As investors become risk averse and seek to recoup losses, higher funding costs affect economic activity, reducing demand and expanding into a credit contraction.",
   "ccs": [],
-  "cat": "eq",
-  "imp": "high"
+  "cat": "tc",
+  "imp": "medium"
  },
  {
-  "title": "Spain’s election could pull Madrid closer to Trump’s Washington",
-  "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-  "source": "CNBC",
-  "date": "2026-11-27T13:00:42+00:00",
-  "desc": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+  "title": "Spain’s election winners have one big reason to play nice",
+  "link": "https://www.ft.com/content/1411d8a6-5efa-45d2-967a-590204fd783d?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-11-30T16:35:38+00:00",
+  "desc": "Some of Vox’s extreme instincts need to remain contained — and the country’s outperforming economy provides a strong incentive to make that so",
   "ccs": [
    "ES"
   ],
@@ -382,71 +132,243 @@
   "imp": "low"
  },
  {
-  "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
-  "link": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-11-27T12:48:00+00:00",
-  "desc": "The multiday outage has left customers struggling to reach the insurer during one of the year’s busiest travel weeks.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Euríbor hoy, 27 de noviembre: El Euríbor cierra la semana al alza",
-  "link": "https://www.expansion.com/mercados/euribor/2026/11/27/euribor-hoy-27-noviembre-euribor-cierra-semana-alza.html",
-  "source": "Expansión",
-  "date": "2026-11-27T12:44:04+00:00",
-  "desc": "Con el último descenso del Euríbor, la media mensual se sitúa en 3,313% en noviembre, lo que supone un aumento de 0,073 puntos respecto al mes anterior. Leer",
+  "title": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?",
+  "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-11-30T16:30:00+00:00",
+  "desc": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "First principles to cling to when markets convulse",
-  "link": "https://www.ft.com/content/839c7d2c-adad-4e70-9abd-3cd5bdf5e09e?syn-25a6b1a6=1",
+  "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
+  "link": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
+  "source": "CNBC",
+  "date": "2026-11-30T16:12:00+00:00",
+  "desc": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies. Experts said they might succeed.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+  "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-11-30T16:02:00+00:00",
+  "desc": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "US tech stocks rise at end of bruising month",
+  "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
   "source": "Financial Times",
-  "date": "2026-11-27T12:32:08+00:00",
-  "desc": "If you haven’t a clue what to do right now, stick to the investment basics",
+  "date": "2026-11-30T16:01:33+00:00",
+  "desc": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+  "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+  "source": "CNBC",
+  "date": "2026-11-30T16:01:13+00:00",
+  "desc": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Sarkozy loses appeal in Libyan corruption case",
+  "link": "https://www.ft.com/content/63307125-7b79-4d9d-9d6f-ace96a7b0593?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-11-30T15:59:44+00:00",
+  "desc": "Former French president is challenging ruling sentencing him to 5 years in prison over alleged campaign financing from Gaddafi",
+  "ccs": [
+   "FR"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.",
+  "link": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-11-30T15:48:00+00:00",
+  "desc": "A Seaport analyst is bullish on AI adoption but thinks it will take longer than the industry and Wall Street are expecting.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Before buying cheap tech stocks, consider this warning sign",
+  "link": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-11-30T15:39:00+00:00",
+  "desc": "Tech stocks might look cheap, because analysts haven’t gotten around to cutting their estimates yet as stock prices have fallen.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+  "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+  "source": "CNBC",
+  "date": "2026-11-30T15:26:52+00:00",
+  "desc": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "high"
+ },
+ {
+  "title": "Dads are using paternity leave to save their families thousands of dollars — but it’s still a ‘boss lottery’",
+  "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-11-30T15:10:00+00:00",
+  "desc": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+  "ccs": [],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "Anthropic delays next model launch to improve safety",
+  "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-11-30T15:02:53+00:00",
+  "desc": "Chief executive Dario Amodei says work will be pushed back ‘at least’ six weeks",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
-  "link": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
-  "source": "CNBC",
-  "date": "2026-11-27T12:00:22+00:00",
-  "desc": "AI stocks have fallen in recent times as investors question the sustainability of the AI boom.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Un hombre cambiado: ¿Cómo dirigirá Jensen Huang a Nvidia a partir de ahora?",
-  "link": "https://www.expansion.com/economia/financial-times/2026/11/27/hombre-cambiado-dirigira-jensen-huang-nvidia-partir.html",
+  "title": "Los mercados amenazan con forzar a los responsables políticos y a las empresas a tomar medidas",
+  "link": "https://www.expansion.com/economia/financial-times/2026/11/30/mercados-amenazan-forzar-responsables-politicos-empresas-tomar-medidas.html",
   "source": "Expansión",
-  "date": "2026-11-27T10:47:32+00:00",
-  "desc": "Empleados, analistas y expertos legales se preguntan si habrá reformas en la estructura directiva y el gobierno corporativo de la empresa. Leer",
+  "date": "2026-11-30T14:54:37+00:00",
+  "desc": "La estrategia de limitarse a ‘aguantar el tipo’ amenaza con desembocar en un reajuste desordenado en 2027. Leer",
   "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
+  "cat": "eq",
+  "imp": "low"
  },
  {
-  "title": "Trump Can’t Rescue the Stock Market. Here’s What Can.",
-  "link": "https://www.wsj.com/finance/stocks/trump-cant-rescue-the-stock-market-heres-what-can-1b97a560?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-11-27T10:30:00+00:00",
-  "desc": "The president tried to arrest the stock market’s decline by engineering Jensen Huang’s return to Nvidia. To find a bottom, something more fundamental needs to shift.",
+  "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+  "link": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-11-30T14:53:05+00:00",
+  "desc": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
   "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
+  "cat": "fx",
+  "imp": "high"
  },
  {
-  "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-  "link": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+  "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+  "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
   "source": "CNBC",
-  "date": "2026-11-27T10:13:44+00:00",
-  "desc": "Chinese stocks rebounded sharply after a rare intraday state media readout cheered investors as top policymakers pledged market liquidity support.",
+  "date": "2026-11-30T14:40:45+00:00",
+  "desc": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+  "ccs": [
+   "SA"
+  ],
+  "cat": "en_",
+  "imp": "medium"
+ },
+ {
+  "title": "Spain’s coalition talks to hinge on far-right immigration demands",
+  "link": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-11-30T14:10:57+00:00",
+  "desc": "Conservative People’s Party has taken more cautious approach to the mass deportations its populist partner Vox has campaigned on",
+  "ccs": [
+   "ES"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+  "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+  "source": "CNBC",
+  "date": "2026-11-30T13:39:19+00:00",
+  "desc": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
+  "link": "https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html",
+  "source": "CNBC",
+  "date": "2026-11-30T13:15:01+00:00",
+  "desc": "Medicare open enrollment, which lasts through Dec. 7, allows beneficiaries to shop for new coverage for 2027.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Euríbor hoy se despide de noviembre con la tasa mensual más alta desde junio de 2024",
+  "link": "https://www.expansion.com/mercados/euribor/2026/11/30/euribor-hoy-se-despide-de-noviembre-con-la-tasa-mensual-mas-alta-desde-junio-de-2024.html",
+  "source": "Expansión",
+  "date": "2026-11-30T12:38:27+00:00",
+  "desc": "El Euríbor a 12 meses cierra noviembre con una media del 3,314%, la más alta desde julio de 2024. Supera en casi 1,1 puntos a la de hace un año y se convierte en el mes más caro de 2026. Para una hipoteca media que se re",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Europe’s far right will not revive fascism",
+  "link": "https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-11-30T12:30:23+00:00",
+  "desc": "Vox, the AfD and the RN won’t take the continent back to the 1930s — but they pose other economic and social dangers",
+  "ccs": [
+   "KR"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
+  "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+  "source": "CNBC",
+  "date": "2026-11-30T12:22:25+00:00",
+  "desc": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+  "ccs": [
+   "ES"
+  ],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "El precio del Bitcoin hoy, 30 de noviembre: el Bitcoin desciende hasta los 59.621,06 dólares",
+  "link": "https://www.expansion.com/mercados/bitcoin/2026/11/30/precio-bitcoin-hoy-30-noviembre-bitcoin-desciende-59-621-06-dolares.html",
+  "source": "Expansión",
+  "date": "2026-11-30T12:02:55+00:00",
+  "desc": "Desciende el precio del bitcoin hoy 30 de noviembre y se queda en 59.621,06 dólares Leer",
+  "ccs": [],
+  "cat": "fx",
+  "imp": "medium"
+ },
+ {
+  "title": "Companies With Wide Moats Are the Holy Grail of Investing",
+  "link": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-11-30T11:29:00+00:00",
+  "desc": "Plus, Mr. Huang goes to Washington.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Nvidia’s Huang heads to Washington facing tough questions",
+  "link": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-11-30T11:00:04+00:00",
+  "desc": "Chief executive will be grilled by Congress about affair with alleged Chinese spy and China obtaining company’s advanced AI chips",
   "ccs": [
    "CN"
   ],
@@ -454,25 +376,115 @@
   "imp": "medium"
  },
  {
-  "title": "El precio del Bitcoin hoy, 27 de noviembre: el Bitcoin asciende de los 62.000 dólares",
-  "link": "https://www.expansion.com/mercados/bitcoin/2026/11/27/precio-bitcoin-hoy-27-noviembre-bitcoin-asciende-62-000-dolares.html",
-  "source": "Expansión",
-  "date": "2026-11-27T10:03:33+00:00",
-  "desc": "Asciende el precio del bitcoin hoy 27 de noviembre y se queda en 61.588,98 dólares. Leer",
-  "ccs": [],
-  "cat": "fx",
-  "imp": "medium"
- },
- {
-  "title": "El oso de Wall Street cierra sus apuestas bajistas contra el Nasdaq",
-  "link": "https://www.expansion.com/inversion/2026/11/27/oso-wall-street-cierra-apuestas-bajistas-nasdaq.html",
-  "source": "Expansión",
-  "date": "2026-11-27T09:50:18+00:00",
-  "desc": "El inversor de Wall Street famoso por sus apuestas bajistas en Wall Street anunció esta semana que ha cerrado posiciones en cuanto a apostar contra el Nasdaq tecnológico. Sin embargo, no descarta abrir nuevas posiciones",
+  "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
+  "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
+  "source": "CNBC",
+  "date": "2026-11-30T11:00:01+00:00",
+  "desc": "A $38.7 billion hemp industry faces extinction as marijuana and alcohol giants battle hemp businesses for influence in Trump's Washington.",
   "ccs": [
    "US"
   ],
   "cat": "eq",
   "imp": "low"
+ },
+ {
+  "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+  "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+  "source": "CNBC",
+  "date": "2026-11-30T10:58:32+00:00",
+  "desc": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
+  "link": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-11-30T10:30:00+00:00",
+  "desc": "Legal firms remain one of the last untapped white-collar areas for PE takeovers.",
+  "ccs": [],
+  "cat": "ma",
+  "imp": "medium"
+ },
+ {
+  "title": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
+  "link": "https://www.wsj.com/finance/stocks/the-dot-com-crash-was-good-for-housing-stocks-investors-are-betting-on-a-repeat-015cb2bf?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-11-30T10:30:00+00:00",
+  "desc": "Shares in home builders are rallying as a rush into bonds puts downward pressure on mortgage rates.",
+  "ccs": [],
+  "cat": "bd",
+  "imp": "high"
+ },
+ {
+  "title": "Goldman Sachs: con PP y Vox, el Ibex seguirá como la \"Bolsa brillante de Europa\"",
+  "link": "https://www.expansion.com/mercados/2026/11/30/goldman-sachs-pp-vox-ibex-seguira-bolsa-brillante-europa.html",
+  "source": "Expansión",
+  "date": "2026-11-30T10:14:23+00:00",
+  "desc": "Los analistas interpretan el impacto del 29N para las acciones y los bonos españoles. Leer",
+  "ccs": [
+   "ES"
+  ],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "Stock Market Today: Tech Stocks Keep Regaining Ground",
+  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-11-30T10:01:18+00:00",
+  "desc": "Nasdaq climbs after last week's rally",
+  "ccs": [
+   "US"
+  ],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Los valores del Ibex que más suben con el cambio político",
+  "link": "https://www.expansion.com/mercados/2026/11/30/valores-ibex-suben-cambio-politico.html",
+  "source": "Expansión",
+  "date": "2026-11-30T08:57:02+00:00",
+  "desc": "Los inversores ajustan hoy sus carteras sin pasar por alto el cambio político y de gobierno en España. La jornada depara subidas significativas en algunas de las empresas señaladas por los analistas como más sensibles al",
+  "ccs": [
+   "ES"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "El valor de la Bolsa española más sensible a la política se bloquea",
+  "link": "https://www.expansion.com/mercados/2026/11/30/valor-bolsa-espanola-sensible-politica-bloquea.html",
+  "source": "Expansión",
+  "date": "2026-11-30T08:32:59+00:00",
+  "desc": "Las elecciones generales celebradas ayer en España han confirmado un cambio político, y de gobierno. Los inversores no desaprovechan la ocasión para volver a tomar posiciones en el valor de la Bolsa española más sensible",
+  "ccs": [
+   "ES"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "¿Cómo puedo sacar más partido al ahorro para la jubilación?",
+  "link": "https://www.expansion.com/mercados/2026/11/30/sacar-partido-ahorro-jubilacion.html",
+  "source": "Expansión",
+  "date": "2026-11-30T06:56:41+00:00",
+  "desc": "¿Cuándo debo empezar a planificar mi jubilación? ¿Cómo realizo las aportaciones? ¿Cómo diversifico y qué debo tener en cuenta al elegir entre distintas alternativas de inversión? ¿Debo revisar mi estrategia a medida que",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Saudi Arabia at war",
+  "link": "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-11-30T05:00:18+00:00",
+  "desc": "Strikes by Yemen’s Houthis have shaken Mohammed bin Salman’s plans",
+  "ccs": [
+   "SA"
+  ],
+  "cat": "gp",
+  "imp": "high"
  }
 ]
