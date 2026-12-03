@@ -1,71 +1,455 @@
 [
  {
-  "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
-  "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
-  "source": "CNBC",
-  "date": "2026-12-03T05:43:28+00:00",
-  "desc": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+  "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+  "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+  "source": "CNBC Markets",
+  "date": "2026-12-03T18:15:25+00:00",
+  "desc": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
   "ccs": [],
-  "cat": "en_",
+  "cat": "cm",
+  "imp": "high"
+ },
+ {
+  "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+  "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+  "source": "CNBC",
+  "date": "2026-12-03T18:04:11+00:00",
+  "desc": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+  "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+  "source": "CNBC",
+  "date": "2026-12-03T18:01:31+00:00",
+  "desc": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "gp",
   "imp": "medium"
  },
  {
-  "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
-  "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+  "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+  "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-03T05:01:00+00:00",
-  "desc": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
+  "date": "2026-12-03T18:01:00+00:00",
+  "desc": "Anthropic has called cybersecurity “one of our most important near-term opportunities.”",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "Lineker and Drogba join footballers pushing for Fifa voting rights",
-  "link": "https://www.ft.com/content/1639b3eb-07de-4e7a-af14-d9f3595e255c?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-03T05:00:24+00:00",
-  "desc": "Dozens of current and ex-players are demanding two voting positions on Fifa’s crucial decision-making body",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Most EVs sold in EU would not get ‘Made in Europe’ subsidies, study says",
-  "link": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-03T05:00:24+00:00",
-  "desc": "Trade body for European carmakers says companies must be given more time to comply with bloc’s flagship rules",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Don’t blame politicians for our economic woes",
-  "link": "https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-03T05:00:15+00:00",
-  "desc": "The government is normally alongside the rest of us in the crowd as spectators",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
-  "link": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-03T05:00:14+00:00",
-  "desc": "Rene Haas’s package at chip group could place him among the highest-paid chief executives in the US",
+  "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+  "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+  "source": "CNBC",
+  "date": "2026-12-03T17:56:21+00:00",
+  "desc": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
   "ccs": [],
   "cat": "ma",
   "imp": "medium"
  },
  {
-  "title": "Buffett family foundations face $8bn annual giveaway",
-  "link": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-03T05:00:14+00:00",
-  "desc": "Legendary investor left four charities shares in Berkshire Hathaway worth $163bn",
+  "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
+  "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-03T17:55:00+00:00",
+  "desc": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
   "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+  "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-03T17:52:00+00:00",
+  "desc": "An urgent warning from the NSA and tech giants could trigger a massive cybersecurity spending boom",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "French government bonds rally on Lisnard polling surge",
+  "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-03T17:48:27+00:00",
+  "desc": "Emergence of rightwing presidential hopeful sparks investor hopes of avoiding Le Pen-Mélenchon run-off",
+  "ccs": [
+   "FR"
+  ],
+  "cat": "bd",
+  "imp": "high"
+ },
+ {
+  "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
+  "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-03T17:48:00+00:00",
+  "desc": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+  "ccs": [
+   "US"
+  ],
+  "cat": "cb",
+  "imp": "medium"
+ },
+ {
+  "title": "Jared Kushner sues book publisher over alleged billions in Gulf payments",
+  "link": "https://www.ft.com/content/29f19c4f-146f-4709-ab6e-8002a5ff04a9?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-03T17:46:50+00:00",
+  "desc": "Donald Trump’s son-in-law seeking damages over what he calls ‘preposterous’ bribery claims",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+  "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+  "source": "CNBC",
+  "date": "2026-12-03T17:46:49+00:00",
+  "desc": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "What it’s like to study abroad — 40 years after graduating from college",
+  "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-03T17:43:00+00:00",
+  "desc": "University programs in places like Italy and Japan give adults a chance to be students again.",
+  "ccs": [
+   "IT",
+   "JP"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "What Warren Buffett can teach families about estate planning",
+  "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-03T17:43:00+00:00",
+  "desc": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+  "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-03T17:36:00+00:00",
+  "desc": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&P 500 hides much deeper losses in the average stock and how to rebalance.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "cb",
+  "imp": "high"
+ },
+ {
+  "title": "Bitcoin drops 10% as quantum security worries grow",
+  "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+  "source": "CNBC",
+  "date": "2026-12-03T17:35:53+00:00",
+  "desc": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Su aburrido fondo de renta fija puede estar convirtiéndose en una apuesta por la IA",
+  "link": "https://www.expansion.com/economia/financial-times/2026/12/03/aburrido-fondo-renta-fija-convirtiendose-apuesta-ia.html",
+  "source": "Expansión",
+  "date": "2026-12-03T17:19:31+00:00",
+  "desc": "Los bonos del sector tecnológico y de la tecnología de datos representan actualmente el 6,3% del índice FTSE US Broad Investment-Grade, frente al 4,2% del año pasado. Leer",
+  "ccs": [
+   "GB"
+  ],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
+  "link": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
+  "source": "CNBC",
+  "date": "2026-12-03T17:15:25+00:00",
+  "desc": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+  "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-03T17:15:00+00:00",
+  "desc": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+  "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-03T17:08:20+00:00",
+  "desc": "Circle, Coinbase and Strategy slump on threat to digital asset infrastructure",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Jensen Huang admits affair with Nvidia employee in fiery Senate hearing",
+  "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-03T16:59:53+00:00",
+  "desc": "CEO faces questions over alleged affair with suspected Chinese spy in Senate testimony",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+  "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-03T16:54:00+00:00",
+  "desc": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "inf",
+  "imp": "medium"
+ },
+ {
+  "title": "ICE detains Russian state TV journalist",
+  "link": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-03T16:48:19+00:00",
+  "desc": "Russian embassy in the US has demanded immediate release of Channel One correspondent",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+  "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-03T16:40:00+00:00",
+  "desc": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
+  "ccs": [],
+  "cat": "fx",
+  "imp": "high"
+ },
+ {
+  "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+  "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+  "source": "CNBC",
+  "date": "2026-12-03T16:33:16+00:00",
+  "desc": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "high"
+ },
+ {
+  "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+  "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+  "source": "CNBC",
+  "date": "2026-12-03T16:13:18+00:00",
+  "desc": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Tech firms and US warn of urgent encryption threat",
+  "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-03T15:20:32+00:00",
+  "desc": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+  "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+  "source": "CNBC",
+  "date": "2026-12-03T15:00:11+00:00",
+  "desc": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
+  "link": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-03T14:18:00+00:00",
+  "desc": "The calls for greater Treasury oversight come as the Swiss banking giant increasingly looks to the U.S. for growth.",
+  "ccs": [
+   "US",
+   "CH"
+  ],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "Tech companies give markets a scare about encryption. What investors need to know",
+  "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+  "source": "CNBC",
+  "date": "2026-12-03T14:13:57+00:00",
+  "desc": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Buffett's best advice for most individual investors",
+  "link": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+  "source": "CNBC",
+  "date": "2026-12-03T13:46:23+00:00",
+  "desc": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+  "link": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-03T13:22:00+00:00",
+  "desc": "Prominent figures in crypto and cybersecurity worry that AI-fueled discoveries could undermine encryption tools used by digital currencies.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "What will happen to Warren Buffett’s $158 billion fortune?",
+  "link": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
+  "source": "CNBC",
+  "date": "2026-12-03T12:59:57+00:00",
+  "desc": "Warren Buffett's estate plan sets up one of the largest philanthropic challenges in history: how to give away more than $158 billion on a short timeline.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Euríbor hoy, 3 de diciembre: vuelve a subir hasta el 3,359% y se acerca al máximo del año",
+  "link": "https://www.expansion.com/mercados/euribor/2026/12/03/euribor-hoy-3-diciembre-vuelve-subir-3-359-acerca-maximo-ano.html",
+  "source": "Expansión",
+  "date": "2026-12-03T12:44:44+00:00",
+  "desc": "El Euríbor a 12 meses retoma la tendencia alcista y sube 35 milésimas, hasta el 3,359%. Con este dato, la media provisional de diciembre se sitúa en el 3,342%, más de un punto por encima de la de diciembre de 2025 (2,267",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Los bancos acusan en Bolsa los riesgos sobre el cifrado",
+  "link": "https://www.expansion.com/mercados/2026/12/03/bancos-acusan-bolsa-riesgos-sobre-cifrado.html",
+  "source": "Expansión",
+  "date": "2026-12-03T12:31:05+00:00",
+  "desc": "La alerta conjunta lanzada para advertir de la amenaza de la IA y la cuántica sobre los sistemas de cifrado y la criptografía saltan al ámbito bursátil. Los bancos destacan al frente de las caídas de hoy en Europa, y en",
+  "ccs": [],
+  "cat": "ma",
+  "imp": "medium"
+ },
+ {
+  "title": "Russia strikes Kyiv shopping centre",
+  "link": "https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de",
+  "source": "Financial Times",
+  "date": "2026-12-03T12:13:03+00:00",
+  "desc": "Daytime attacks increasingly target once-shielded areas of Ukrainian capital",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+  "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+  "source": "CNBC Markets",
+  "date": "2026-12-03T12:00:01+00:00",
+  "desc": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "A Budget Crisis Looms. Babies to the Rescue?",
+  "link": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-03T11:38:00+00:00",
+  "desc": "Plus, the bitcoin blues are back",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "high"
+ },
+ {
+  "title": "Greenspan and Buffett Embodied Peak Human",
+  "link": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-03T11:13:00+00:00",
+  "desc": "Plus, AI’s revenue effects, productivity and interest rates, and an economics retraction.",
+  "ccs": [],
+  "cat": "er",
+  "imp": "medium"
+ },
+ {
+  "title": "Warren Buffett, un legado muy presente",
+  "link": "https://www.expansion.com/opinion/2026/12/03/warren-buffett-legado-presente.html",
+  "source": "Expansión",
+  "date": "2026-12-03T10:56:23+00:00",
+  "desc": "Leer",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
+  "link": "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-03T10:30:00+00:00",
+  "desc": "The bigger risk for investors is a steady, bipartisan push to squeeze insurers.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "El bitcoin se derrumba con las alertas de seguridad sobre el encriptado",
+  "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/03/bitcoin-derrumba-alertas-seguridad-sobre-encriptado.html",
+  "source": "Expansión",
+  "date": "2026-12-03T10:15:38+00:00",
+  "desc": "Noviembre fue el peor mes para el bitcoin desde junio de 2022. Pero jornadas como la de hoy multiplican las presiones bajistas. La amenaza de la IA y de la cuántica sobre el encriptado desata un vendaval de ventas sobre",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Stock Market Today: Bitcoin Slides on Worries AI Could Crack Crypto",
+  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-03T10:03:25+00:00",
+  "desc": "Stocks mixed; Nvidia shares slip as Jensen Huang testifies",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "El Dax 40 vuelve a apoyarse en el soporte de largo plazo",
+  "link": "https://www.expansion.com/mercados/2026/12/03/dax-40-vuelve-apoyarse-soporte-plazo.html",
+  "source": "Expansión",
+  "date": "2026-12-03T07:06:52+00:00",
+  "desc": "El índice de la Bolsa alemana ha corregido un 10% de máximo a mínimo de la caída durante el mes de noviembre. Leer",
+  "ccs": [
+   "DE"
+  ],
   "cat": "eq",
   "imp": "low"
  },
@@ -80,7 +464,7 @@
   "imp": "medium"
  },
  {
-  "title": "‘Playing catch-up’: The 56 watchdogs writing Wall Street’s new rules",
+  "title": "The unlikely policemen of Wall Street’s new money machine",
   "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
   "source": "Financial Times",
   "date": "2026-12-03T05:00:05+00:00",
@@ -90,386 +474,5 @@
   ],
   "cat": "rg",
   "imp": "medium"
- },
- {
-  "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
-  "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-03T04:36:00+00:00",
-  "desc": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-  "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
-  "source": "CNBC",
-  "date": "2026-12-03T03:51:36+00:00",
-  "desc": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang.",
-  "ccs": [
-   "CN"
-  ],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-  "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-03T03:45:00+00:00",
-  "desc": "“I’ve read that this strategy is not always as successful as it sounds.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-  "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-03T03:30:00+00:00",
-  "desc": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
-  "link": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-03T03:13:30+00:00",
-  "desc": "John Moolenaar characterises Tim Teter’s testimony on Capitol Hill as part of ‘a pattern of disregard for national security’",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-  "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-  "source": "CNBC",
-  "date": "2026-12-03T02:44:30+00:00",
-  "desc": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-  "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-  "source": "CNBC",
-  "date": "2026-12-03T02:09:52+00:00",
-  "desc": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
-  "ccs": [
-   "US",
-   "CN"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-  "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-03T01:06:00+00:00",
-  "desc": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
-  "ccs": [],
-  "cat": "er",
-  "imp": "medium"
- },
- {
-  "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-  "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-03T01:05:00+00:00",
-  "desc": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "er",
-  "imp": "medium"
- },
- {
-  "title": "Las inversiones 'value' dan un sorpasso histórico a las de crecimiento",
-  "link": "https://www.expansion.com/mercados/2026/12/03/inversiones-value-dan-sorpasso-historico-crecimiento.html",
-  "source": "Expansión",
-  "date": "2026-12-03T00:57:20+00:00",
-  "desc": "El mercado rinde homenaje a Warren Buffett, el gurú de la inversión en valor fallecido esta semana, con un vuelco histórico en las valoraciones de las temáticas 'value' frente a las de crecimiento. Leer",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
-  "link": "https://www.wsj.com/business/cahill-gordon-is-the-latest-storied-law-firm-fighting-for-its-future-accfd933?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-03T00:48:00+00:00",
-  "desc": "The century-old firm is trying to merge with a larger rival, but those efforts have hit roadblocks as industry convulsions continue.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-  "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-  "source": "CNBC",
-  "date": "2026-12-03T00:39:07+00:00",
-  "desc": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
-  "link": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html",
-  "source": "CNBC",
-  "date": "2026-12-03T00:34:53+00:00",
-  "desc": "The conflict between AI labs wanting to maximize token bills and services companies trying to lower the costs could work in favor of Indian IT companies.",
-  "ccs": [
-   "IN",
-   "KR"
-  ],
-  "cat": "gp",
-  "imp": "medium"
- },
- {
-  "title": "What Warren Buffett can teach families about estate planning",
-  "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-03T00:24:00+00:00",
-  "desc": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "La historia marca la fecha final al 'rally' de la IA en Bolsa",
-  "link": "https://www.expansion.com/mercados/2026/12/03/historia-marca-fecha-final-rally-ia-bolsa.html",
-  "source": "Expansión",
-  "date": "2026-12-03T00:20:41+00:00",
-  "desc": "Se cumplen cuatro años del lanzamiento de ChatGPT. ¿Queda recorrido al mercado? Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Adiós a Buffett, el maestro de la inversión que hizo ganar 700 dólares por cada centavo",
-  "link": "https://www.expansion.com/mercados/2026/12/03/adios-buffett-maestro-inversion-hizo-ganar-700-dolares-centavo.html",
-  "source": "Expansión",
-  "date": "2026-12-03T00:19:54+00:00",
-  "desc": "El ‘Oráculo de Omaha’ fallece a los 96 años tras hacer de Berkshire Hathaway buque insignia del mercado y legar a la caridad el 99% de su millonaria fortuna. Leer",
-  "ccs": [],
-  "cat": "fx",
-  "imp": "medium"
- },
- {
-  "title": "El BCE, partidario de subir tipos, según el economista jefe",
-  "link": "https://www.expansion.com/mercados/2026/12/03/bce-partidario-subir-tipos-economista-jefe.html",
-  "source": "Expansión",
-  "date": "2026-12-03T00:19:36+00:00",
-  "desc": "Philip Lane, economista jefe del Banco Central Europeo (BCE), se muestra partidario de acometer una subida de los tipos de interés en la reunión que el Consejo de Gobierno celebrará el próximo 17 de diciembre. Leer",
-  "ccs": [],
-  "cat": "cb",
-  "imp": "medium"
- },
- {
-  "title": "Warren Buffett: “Le echaremos muchísimo de menos”, dicen Gates y Dimon",
-  "link": "https://www.expansion.com/economia/financial-times/2026/12/03/warren-buffett-le-echaremos-muchisimo-dicen-gates-dimon.html",
-  "source": "Expansión",
-  "date": "2026-12-03T00:12:39+00:00",
-  "desc": "Los líderes empresariales más influyentes de Estados Unidos reflexionan sobre el legado del inversor. Leer",
-  "ccs": [
-   "US"
-  ],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
-  "link": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
-  "source": "CNBC",
-  "date": "2026-12-02T23:34:08+00:00",
-  "desc": "The \"Mad Money\" host analyzed Berkshire Hathaway's equity portfolio in the wake of Warren Buffett's death.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-  "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-  "source": "CNBC",
-  "date": "2026-12-02T23:16:08+00:00",
-  "desc": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
-  "ccs": [
-   "CN"
-  ],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-  "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-  "source": "CNBC",
-  "date": "2026-12-02T23:09:21+00:00",
-  "desc": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-  "ccs": [],
-  "cat": "er",
-  "imp": "medium"
- },
- {
-  "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-  "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-02T23:03:00+00:00",
-  "desc": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "BlackRock, optimista con las acciones estadounidenses",
-  "link": "https://www.expansion.com/economia/financial-times/2026/12/02/blackrock-optimista-acciones-estadounidenses.html",
-  "source": "Expansión",
-  "date": "2026-12-02T22:59:50+00:00",
-  "desc": "La mayor gestora del mundo cree que una mayor adopción de la IA ha impulsado el atractivo de la renta variable. Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
-  "link": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-02T22:21:00+00:00",
-  "desc": "Buffett’s name is still attached to a proposal to increase taxes on millionaires. It hasn’t happened yet.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Los bajistas se equivocan: un colapso en Bolsa no es probable",
-  "link": "https://www.expansion.com/economia/financial-times/2026/12/02/bajistas-equivocan-colapso-bolsa-probable.html",
-  "source": "Expansión",
-  "date": "2026-12-02T21:47:18+00:00",
-  "desc": "Las acciones vuelven a parecer atractivas tras la reciente corrección, dado el crecimiento previsto para el próximo año. Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
-  "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-02T21:40:00+00:00",
-  "desc": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
-  "ccs": [],
-  "cat": "er",
-  "imp": "medium"
- },
- {
-  "title": "Nvidia Testimony Continues",
-  "link": "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-02T21:19:00+00:00",
-  "desc": "Plus, tech stocks fall and Warren Buffett’s death draws tributes",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-  "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
-  "source": "CNBC",
-  "date": "2026-12-02T20:08:44+00:00",
-  "desc": "Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.",
-  "ccs": [
-   "CN"
-  ],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
-  "link": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
-  "source": "CNBC",
-  "date": "2026-12-02T20:02:19+00:00",
-  "desc": "Sports superstars LeBron James, Alex Rodriguez and Billie Jean King pay tribute to Warren Buffett for advice he gave them about money, life beyond athletics.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
-  "link": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-02T19:52:00+00:00",
-  "desc": "The secret to Berkshire Hathaway’s investing success lay in the creative ways its two leaders managed to work together.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Vanguard apuesta por Europa para diversificar en 2027",
-  "link": "https://www.expansion.com/mercados/2026/12/02/vanguard-apuesta-europa-diversificar-2027.html",
-  "source": "Expansión",
-  "date": "2026-12-02T18:40:28+00:00",
-  "desc": "La gestora cree que la inteligencia artificial será una tecnología transformadora, pero no estará exenta de riesgos. Por ello, vira su inversión hacia Europa, menos expuesta al sector tecnológico. Leer",
-  "ccs": [],
-  "cat": "ma",
-  "imp": "medium"
- },
- {
-  "title": "Arcano aconseja destinar el 50-70% de la cartera a activos europeos en 2027",
-  "link": "https://www.expansion.com/mercados/fondos/2026/12/02/arcano-aconseja-destinar-50-70-cartera-activos-europeos-2027.html",
-  "source": "Expansión",
-  "date": "2026-12-02T18:13:35+00:00",
-  "desc": "La firma aconseja que más de la mitad de la cartera esté expuesta a activos europeos. Advierte de que una cartera excesivamente concentrada en Estados Unidos afronta varios riesgos. Leer",
-  "ccs": [
-   "US"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "‘Warren Will Call You’: How Our WSJ Reporters Got to Know Buffett Over Decades",
-  "link": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-02T17:38:00+00:00",
-  "desc": "Watch as reporters recall meeting the legendary investor in his pajamas, and discussing movies, journalism and commas.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "La IA convierte el Black Friday en un momento aún más oscuro para los minoristas",
-  "link": "https://www.expansion.com/economia/financial-times/2026/12/02/ia-convierte-black-friday-momento-aun-oscuro-minoristas.html",
-  "source": "Expansión",
-  "date": "2026-12-02T17:15:15+00:00",
-  "desc": "La irrupción de los agentes dedicados a la búsqueda de descuentos podría hacer que el frenesí de gasto estacional resulte más perjudicial para el sector. Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
-  "link": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-02T16:46:00+00:00",
-  "desc": "The calls for greater Treasury oversight come as the Swiss banking giant increasingly looks to the U.S. for growth.",
-  "ccs": [
-   "US",
-   "CH"
-  ],
-  "cat": "bd",
-  "imp": "medium"
- },
- {
-  "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
-  "link": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-best-lessons-advice-wisdom.html",
-  "source": "CNBC",
-  "date": "2026-12-02T15:44:05+00:00",
-  "desc": "Berkshire Hathaway is in itself an extraordinary legacy to leave behind, but Buffett also shared business and life lessons, like invest in yourself.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
  }
 ]
