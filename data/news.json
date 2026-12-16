@@ -1,10 +1,184 @@
 [
  {
-  "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-  "link": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+  "title": "Your doctor is probably distracted. How to make them listen to you anyway.",
+  "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T16:23:00+00:00",
+  "desc": "I’m an ER doctor. When I needed care, I felt gaslit in the exam room.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+  "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
   "source": "CNBC",
-  "date": "2026-12-16T07:34:44+00:00",
-  "desc": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
+  "date": "2026-12-16T16:20:01+00:00",
+  "desc": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+  "ccs": [],
+  "cat": "fx",
+  "imp": "medium"
+ },
+ {
+  "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
+  "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-16T16:16:00+00:00",
+  "desc": "U.S. prosecutors, and the SEC have been investigating whether Walter and his businesses committed fraud by concealing connections while borrowing billions from insurers he controls.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "rg",
+  "imp": "medium"
+ },
+ {
+  "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+  "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+  "source": "CNBC",
+  "date": "2026-12-16T16:06:36+00:00",
+  "desc": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department story.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+  "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+  "source": "CNBC",
+  "date": "2026-12-16T16:05:33+00:00",
+  "desc": "Cox Automotive forecasts 16.2 million U.S. new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
+  "link": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T16:04:00+00:00",
+  "desc": "Google’s latest cybersecurity model is capable of finding software vulnerabilities much faster than its other Gemini offerings, the company says.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+  "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+  "source": "CNBC",
+  "date": "2026-12-16T16:03:55+00:00",
+  "desc": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+  "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+  "source": "CNBC",
+  "date": "2026-12-16T16:00:01+00:00",
+  "desc": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+  "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+  "source": "CNBC",
+  "date": "2026-12-16T15:57:09+00:00",
+  "desc": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
+  "ccs": [
+   "US",
+   "KR"
+  ],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+  "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T15:55:00+00:00",
+  "desc": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+  "ccs": [],
+  "cat": "rg",
+  "imp": "medium"
+ },
+ {
+  "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+  "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T15:41:00+00:00",
+  "desc": "The European Central Bank, Bank of England and Bank of Japan are all expected to raise interest rates this week.",
+  "ccs": [
+   "GB",
+   "JP"
+  ],
+  "cat": "cb",
+  "imp": "high"
+ },
+ {
+  "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
+  "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T15:32:00+00:00",
+  "desc": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
+  "ccs": [
+   "ZA"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+  "link": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T15:28:00+00:00",
+  "desc": "Did the U.S. economy just suffer a big hiccup in the final month of 2026? A pair of new surveys of top business executives found a glum mood at the end of the year.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "eq",
+  "imp": "high"
+ },
+ {
+  "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+  "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+  "source": "CNBC",
+  "date": "2026-12-16T15:27:07+00:00",
+  "desc": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Apple announces $8.5 billion deal with Micron for memory",
+  "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+  "source": "CNBC",
+  "date": "2026-12-16T15:18:58+00:00",
+  "desc": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+  "ccs": [],
+  "cat": "ma",
+  "imp": "medium"
+ },
+ {
+  "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
+  "link": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T14:59:00+00:00",
+  "desc": "One of the world’s largest silver miners set plans to combine with another top-ten producer in a deal worth around $2.6 billion, after a year in which the stock prices of both have tumbled.",
+  "ccs": [],
+  "cat": "ma",
+  "imp": "high"
+ },
+ {
+  "title": "Alleged conman inserted himself into US-Iran talks",
+  "link": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-16T14:58:55+00:00",
+  "desc": "Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran",
   "ccs": [
    "US"
   ],
@@ -12,20 +186,92 @@
   "imp": "medium"
  },
  {
-  "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
-  "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-  "source": "CNBC",
-  "date": "2026-12-16T07:26:47+00:00",
-  "desc": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+  "title": "Nvidia stock halves from October’s record high",
+  "link": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-16T14:56:13+00:00",
+  "desc": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+  "ccs": [
+   "CN"
+  ],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+  "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T14:43:00+00:00",
+  "desc": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
   "ccs": [],
-  "cat": "ma",
+  "cat": "er",
   "imp": "medium"
+ },
+ {
+  "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+  "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T14:38:00+00:00",
+  "desc": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+  "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-16T14:32:00+00:00",
+  "desc": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+  "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+  "source": "CNBC",
+  "date": "2026-12-16T14:00:01+00:00",
+  "desc": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Las cotizadas españolas reparten 43.300 millones en dividendos marcan récord en 2026",
+  "link": "https://www.expansion.com/inversion/2026/12/16/cotizadas-espanolas-reparten-43-300-millones-dividendos-marcan-record-2026.html",
+  "source": "Expansión",
+  "date": "2026-12-16T13:30:20+00:00",
+  "desc": "La cifra de los dividendos repartidos por las empresas de la Bolsa hasta noviembre supera el total distribuido en 2025 y supone la cifra más alta de su historia. Supera el anterior récord de 2014. El auge de las recompra",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Why strongmen are so weak abroad",
+  "link": "https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-16T13:24:24+00:00",
+  "desc": "Domestic power has not translated into the external kind for Donald Trump and others",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Un poco de alegría navideña para la Bolsa",
+  "link": "https://www.expansion.com/economia/financial-times/2026/12/16/poco-alegria-navidena-bolsa.html",
+  "source": "Expansión",
+  "date": "2026-12-16T13:02:23+00:00",
+  "desc": "El sentimiento de los inversores minoristas es negativo, lo que implica una señal alcista para los mercados. Leer",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
  },
  {
   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
   "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
   "source": "CNBC",
-  "date": "2026-12-16T07:25:17+00:00",
+  "date": "2026-12-16T12:55:28+00:00",
   "desc": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
   "ccs": [
    "CN"
@@ -34,28 +280,134 @@
   "imp": "medium"
  },
  {
-  "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
-  "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
+  "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+  "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+  "source": "CNBC",
+  "date": "2026-12-16T12:44:33+00:00",
+  "desc": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Corporate America to boost prices sharply again in 2027",
+  "link": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
   "source": "Financial Times",
-  "date": "2026-12-16T07:12:40+00:00",
-  "desc": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
+  "date": "2026-12-16T12:30:09+00:00",
+  "desc": "US finance chiefs expect strong inflation pressures to persist despite Federal Reserve rate rises",
+  "ccs": [],
+  "cat": "inf",
+  "imp": "medium"
+ },
+ {
+  "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
+  "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-16T11:46:00+00:00",
+  "desc": "Three insurers and Guggenheim Partners are no longer targets in the investigation, which authorities told the firms is ongoing.",
+  "ccs": [],
+  "cat": "rg",
+  "imp": "medium"
+ },
+ {
+  "title": "Euríbor hoy, 16 de diciembre: El euríbor enfila a máximos",
+  "link": "https://www.expansion.com/mercados/euribor/2026/12/16/euribor-hoy-16-diciembre-euribor-enfila-maximos.html",
+  "source": "Expansión",
+  "date": "2026-12-16T11:37:41+00:00",
+  "desc": "Tras la subida del Euríbor diario, la media mensual vuelve al 3,314%. Leer",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Inditex supera a LVMH en capitalización bursátil",
+  "link": "https://www.expansion.com/mercados/2026/12/16/inditex-supera-lvmh-capitalizacion-bursatil.html",
+  "source": "Expansión",
+  "date": "2026-12-16T11:36:01+00:00",
+  "desc": "Inditex supera los 180.700 millones de euros de valor en Bolsa, mientras que la capitalización bursátil de LVMH merma hasta los 179.000 millones. El grupo 'retail' más grande del mundo sobrepasa al grupo de lujo por valo",
   "ccs": [
-   "CN"
+   "ES",
+   "FR"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Trillion Dollar Companies Will Be Mediocre Investments",
+  "link": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-16T11:13:00+00:00",
+  "desc": "Plus, the year’s stock gains evaporate",
+  "ccs": [],
+  "cat": "fx",
+  "imp": "medium"
+ },
+ {
+  "title": "Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up.",
+  "link": "https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-16T10:30:00+00:00",
+  "desc": "Low rental mobility has been a support to owners in an otherwise tough market.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+  "link": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+  "source": "CNBC",
+  "date": "2026-12-16T10:12:03+00:00",
+  "desc": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "inf",
+  "imp": "high"
+ },
+ {
+  "title": "El precio del Bitcoin hoy: el Bitcoin no consigue remontar y cae de los 45.000 dólares",
+  "link": "https://www.expansion.com/mercados/bitcoin/2026/12/16/precio-bitcoin-hoy-bitcoin-consigue-remontar-cae-45-000-dolares.html",
+  "source": "Expansión",
+  "date": "2026-12-16T10:04:08+00:00",
+  "desc": "Desciende el precio del bitcoin hoy 16 de diciembre y se queda en 44.508,6 dólares. Leer",
+  "ccs": [],
+  "cat": "fx",
+  "imp": "medium"
+ },
+ {
+  "title": "Stock Market Today: Nasdaq Slips Further Into the Red for 2026",
+  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-16T09:58:07+00:00",
+  "desc": "Tech-heavy index rose Wednesday, partially reversing losses from the past two days",
+  "ccs": [
+   "US"
   ],
   "cat": "tc",
   "imp": "medium"
  },
  {
-  "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-  "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-  "source": "CNBC",
-  "date": "2026-12-16T07:10:07+00:00",
-  "desc": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+  "title": "Goldman y UBS elevan su participación en Indra en pleno rally",
+  "link": "https://www.expansion.com/mercados/2026/12/16/goldman-ubs-elevan-participacion-indra-pleno-rally.html",
+  "source": "Expansión",
+  "date": "2026-12-16T09:34:47+00:00",
+  "desc": "La empresa de Defensa no solo esquiva la reciente corrección el Ibex. Sus acciones rozan el 40% de rally en menos de un mes. Dos grandes firmas como Goldman Sachs y UBS se suman a las compras. Leer",
   "ccs": [
-   "US",
-   "CN"
+   "ES"
   ],
-  "cat": "tc",
+  "cat": "cm",
+  "imp": "medium"
+ },
+ {
+  "title": "Los inversores buscan bonos que se beneficien de los recortes de tipos previstos para 2027",
+  "link": "https://www.expansion.com/economia/financial-times/2026/12/16/inversores-buscan-bonos-beneficien-recortes-tipos-previstos-2027.html",
+  "source": "Expansión",
+  "date": "2026-12-16T09:08:04+00:00",
+  "desc": "Los bonos de Australia y Noruega repuntan mientras los operadores buscan economías que sufren la presión del aumento de los costes de financiación registrado este año Leer",
+  "ccs": [
+   "AU"
+  ],
+  "cat": "bd",
   "imp": "medium"
  },
  {
@@ -69,31 +421,17 @@
   "imp": "low"
  },
  {
-  "title": "Guggenheim, Walter Insurers Told They Are No Longer Target, Subject in Criminal Probe",
-  "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-16T06:39:00+00:00",
-  "desc": "The companies, including Delaware Life and Clear Spring Life & Annuity, recently received letters from the U.S. Attorney’s Office in Manhattan updating their status.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Nvidia stock halves from October’s record high",
-  "link": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+  "title": "Re-examining Nvidia’s history-smashing Jexit dip",
+  "link": "https://www.ft.com/content/54c2c16a-0b7c-4417-b6c5-37e68331463e",
   "source": "Financial Times",
-  "date": "2026-12-16T05:50:37+00:00",
-  "desc": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
-  "ccs": [
-   "CN"
-  ],
-  "cat": "gp",
-  "imp": "high"
+  "date": "2026-12-16T06:55:38+00:00",
+  "desc": "Exit, pursued by a bear",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
  },
  {
-  "title": "How should Europe deal with a mercantilist China?",
+  "title": "What should Europe do about China?",
   "link": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
   "source": "Financial Times",
   "date": "2026-12-16T05:00:25+00:00",
@@ -101,32 +439,8 @@
   "ccs": [
    "CN"
   ],
-  "cat": "ma",
-  "imp": "medium"
- },
- {
-  "title": "Far-right German regional premier moves to dismantle public broadcasters",
-  "link": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-16T05:00:25+00:00",
-  "desc": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
-  "ccs": [
-   "DE"
-  ],
   "cat": "eq",
   "imp": "low"
- },
- {
-  "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
-  "link": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-16T05:00:14+00:00",
-  "desc": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
-  "ccs": [
-   "AU"
-  ],
-  "cat": "cb",
-  "imp": "high"
  },
  {
   "title": "The battle to end Eurostar’s monopoly",
@@ -169,322 +483,5 @@
   "ccs": [],
   "cat": "gp",
   "imp": "medium"
- },
- {
-  "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-  "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-16T02:30:00+00:00",
-  "desc": "‘I left the jewelry box at my father’s house for personal reasons’",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-  "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-16T02:15:00+00:00",
-  "desc": "“My career was in finance, so I am savvier than many about money.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-  "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-16T02:00:00+00:00",
-  "desc": "The final tally of his estate reads much like his investment decisions.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Nueve oportunidades tácticas en Bolsa española para el cambio de año",
-  "link": "https://www.expansion.com/mercados/2026/12/16/nueve-oportunidades-tacticas-bolsa-espanola-cambio-ano.html",
-  "source": "Expansión",
-  "date": "2026-12-16T01:45:14+00:00",
-  "desc": "Pocos periodos concentran ajustes de carteras tan significativos como las últimas y las primeras jornadas de cada año. Valores rezagados, en racha o que abonan dividendos en estas fechas pueden aflorar como oportunidades",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-16T01:35:00+00:00",
-  "desc": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-  "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-  "source": "CNBC",
-  "date": "2026-12-16T01:30:39+00:00",
-  "desc": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
-  "ccs": [
-   "JP"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-  "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-  "source": "CNBC",
-  "date": "2026-12-16T01:16:48+00:00",
-  "desc": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "high"
- },
- {
-  "title": "El bitcoin pierde la mitad de su valor en 2026",
-  "link": "https://www.expansion.com/mercados/criptomonedas/2026/12/16/bitcoin-pierde-mitad-valor-2026.html",
-  "source": "Expansión",
-  "date": "2026-12-16T00:35:43+00:00",
-  "desc": "Las alertas sobre la criptografía cuántica, la política monetaria y las dudas en torno a la IA pesan sobre la principal cripto. Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Trump: “No aposté por el caballo equivocado con Huang. No quería otro Lehman Brothers”",
-  "link": "https://www.expansion.com/economia/2026/12/16/trump-aposte-caballo-equivocado-huang-queria-lehman-brothers.html",
-  "source": "Expansión",
-  "date": "2026-12-16T00:29:50+00:00",
-  "desc": "El presidente de Estados Unidos se abre a pactar salvaguardas para la IA con China, vaticina un cambio de régimen en Cuba en los próximos dos años y carga contra Zelenski por no convocar elecciones. Leer",
-  "ccs": [
-   "US",
-   "CN"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "¿Empieza el mercado a descontar una recesión en Estados Unidos?",
-  "link": "https://www.expansion.com/mercados/2026/12/16/empieza-mercado-descontar-recesion-estados-unidos.html",
-  "source": "Expansión",
-  "date": "2026-12-16T00:19:33+00:00",
-  "desc": "Goldman Sachs eleva a un 20% las probabilidades de crecimiento negativo y la curva de tipos da señales de alarma. Leer",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cm",
-  "imp": "high"
- },
- {
-  "title": "Tres valores españoles y siete internacionales con tirón en 2027",
-  "link": "https://www.expansion.com/inversion/2026/12/16/tres-valores-espanoles-siete-internacionales-tiron-2027.html",
-  "source": "Expansión",
-  "date": "2026-12-16T00:19:26+00:00",
-  "desc": "Tres cotizadas españolas y siete internacionales destacan entre las apuestas para invertir el próximo año, según XTB. Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "El último consejo de inversión que Buffett dejó en su testamento",
-  "link": "https://www.expansion.com/mercados/2026/12/16/ultimo-consejo-inversion-buffett-dejo-testamento.html",
-  "source": "Expansión",
-  "date": "2026-12-16T00:16:46+00:00",
-  "desc": "El mejor inversor del siglo XX, que donará la mayor parte de su patrimonio a fines benéficos, dejó instrucciones sobre cómo debía invertirse parte del dinero destinado a sus familiares y amigos. Leer",
-  "ccs": [],
-  "cat": "rg",
-  "imp": "medium"
- },
- {
-  "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-  "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-16T00:15:00+00:00",
-  "desc": "“She makes $40,000 a year, and I make close to $150,000.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "El BCE subirá mañana los tipos al 2,75% y entrará en fase restrictiva",
-  "link": "https://www.expansion.com/mercados/2026/12/16/bce-subira-manana-tipos-2-75-entrara-fase-restrictiva.html",
-  "source": "Expansión",
-  "date": "2026-12-15T23:32:33+00:00",
-  "desc": "El precio del dinero se incrementará 25 puntos básicos, a un nivel a partir del cual el BCE estima que empieza a lastrar el crecimiento económico. Leer",
-  "ccs": [],
-  "cat": "cb",
-  "imp": "medium"
- },
- {
-  "title": "Los fondos elevan la inversión en Bolsa pese al temor por la IA",
-  "link": "https://www.expansion.com/mercados/fondos/2026/12/16/fondos-elevan-inversion-bolsa-pese-temor-ia.html",
-  "source": "Expansión",
-  "date": "2026-12-15T23:14:07+00:00",
-  "desc": "Los fondos aumentan las inversiones en renta variable y llevan niveles de liquidez a cotas “extremadamente bajas”. Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Warren Buffett’s will: Radical transparency or TMI?",
-  "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-15T22:48:00+00:00",
-  "desc": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
-  "link": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-15T22:35:00+00:00",
-  "desc": "Plus, Trump is considering Bill Pulte for U.N. ambassador, and the secret to cheaper business-class flights.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cb",
-  "imp": "medium"
- },
- {
-  "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-  "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-15T22:30:00+00:00",
-  "desc": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-  "link": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
-  "source": "CNBC",
-  "date": "2026-12-15T22:25:03+00:00",
-  "desc": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-  "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-  "source": "CNBC",
-  "date": "2026-12-15T21:48:51+00:00",
-  "desc": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-  "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-  "source": "CNBC",
-  "date": "2026-12-15T21:46:32+00:00",
-  "desc": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-  "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-15T21:44:00+00:00",
-  "desc": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
-  "ccs": [
-   "ZA"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Dow Drifts Into Red Amid Inflation Fears",
-  "link": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-15T21:27:00+00:00",
-  "desc": "Plus, Oracle’s surge fails to lift tech stocks.",
-  "ccs": [],
-  "cat": "inf",
-  "imp": "high"
- },
- {
-  "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-  "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-15T21:24:00+00:00",
-  "desc": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
-  "ccs": [],
-  "cat": "ma",
-  "imp": "medium"
- },
- {
-  "title": "Iberdrola supera a NextEra y se corona como la eléctrica de mayor valor en Bolsa del mundo",
-  "link": "https://www.expansion.com/empresas/energia/2026/12/15/iberdrola-supera-nextera-corona-electrica-mayor-valor-bolsa-mundo.html",
-  "source": "Expansión",
-  "date": "2026-12-15T21:17:50+00:00",
-  "desc": "La compañía, apoyada en un modelo de negocio centrado en las redes reguladas, la generación eléctrica y una estrategia de crecimiento a largo plazo, se revaloriza un 26% en lo que va de año. Leer",
-  "ccs": [
-   "ES"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-  "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-15T21:08:00+00:00",
-  "desc": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "UN readies caretaker secretary-general after election deadlock",
-  "link": "https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-15T21:00:50+00:00",
-  "desc": "Global organisation could have a stopgap leader for the first time since the 1960s",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-  "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-  "source": "CNBC",
-  "date": "2026-12-15T20:34:26+00:00",
-  "desc": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cb",
-  "imp": "high"
- },
- {
-  "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-  "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-  "source": "CNBC Markets",
-  "date": "2026-12-15T19:25:23+00:00",
-  "desc": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "The Wild Bets Feeding the Stock-Market Frenzy",
-  "link": "https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-15T16:00:00+00:00",
-  "desc": "Plus, remembering Warren Buffett, and a Ponzi schemer goes to prison",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
  }
 ]
