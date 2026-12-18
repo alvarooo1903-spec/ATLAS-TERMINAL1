@@ -1,151 +1,285 @@
 [
  {
-  "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-  "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "title": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+  "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-17T20:34:00+00:00",
-  "desc": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial int",
-  "ccs": [
-   "US"
-  ],
-  "cat": "inf",
-  "imp": "high"
- },
- {
-  "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-  "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-17T20:23:54+00:00",
-  "desc": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
-  "ccs": [
-   "US"
-  ],
-  "cat": "tc",
-  "imp": "high"
- },
- {
-  "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-  "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-17T20:06:00+00:00",
-  "desc": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.",
+  "date": "2026-12-18T11:40:00+00:00",
+  "desc": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
   "ccs": [],
-  "cat": "tc",
+  "cat": "er",
   "imp": "medium"
  },
  {
-  "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-  "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+  "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+  "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
   "source": "CNBC",
-  "date": "2026-12-17T19:53:03+00:00",
-  "desc": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+  "date": "2026-12-18T11:36:18+00:00",
+  "desc": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+  "ccs": [],
+  "cat": "bd",
+  "imp": "high"
+ },
+ {
+  "title": "US tech stocks set to weaken after one-day surge",
+  "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-18T11:13:38+00:00",
+  "desc": "Markets extend uncertain run as investors grapple with outlook for AI",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "high"
+ },
+ {
+  "title": "Why does Burnham want to scrap the House of Lords?",
+  "link": "https://www.ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-18T11:05:49+00:00",
+  "desc": "And what does the UK prime minister want to replace it with?",
+  "ccs": [
+   "GB"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "EU targets Netflix in crackdown on British loophole",
+  "link": "https://www.ft.com/content/7b0157ce-0cc3-42ec-a57b-2dbc3b16f665?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-18T11:00:08+00:00",
+  "desc": "Brussels is considering forcing streaming companies to show more European content",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-  "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+  "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+  "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
   "source": "CNBC",
-  "date": "2026-12-17T19:47:04+00:00",
-  "desc": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+  "date": "2026-12-18T10:34:01+00:00",
+  "desc": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
   "ccs": [],
-  "cat": "en_",
-  "imp": "high"
+  "cat": "eq",
+  "imp": "low"
  },
  {
-  "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
-  "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+  "title": "The Year That AI Tanked the Corporate Bond Market",
+  "link": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-18T10:30:00+00:00",
+  "desc": "Analysts expect the torrent of AI bonds to intensify to over $400 billion next year, putting more pressure on big bond funds.",
+  "ccs": [],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+  "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-18T10:30:00+00:00",
+  "desc": "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
+  "ccs": [],
+  "cat": "er",
+  "imp": "medium"
+ },
+ {
+  "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+  "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-17T19:42:00+00:00",
-  "desc": "The next batch of software earnings come with a “real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
+  "date": "2026-12-18T10:16:00+00:00",
+  "desc": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
   "ccs": [],
   "cat": "er",
   "imp": "high"
  },
  {
-  "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-  "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-  "source": "CNBC",
-  "date": "2026-12-17T19:40:59+00:00",
-  "desc": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+  "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+  "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-18T10:14:00+00:00",
+  "desc": "Revenue drops again, with particular weakness in Greater China.",
   "ccs": [
-   "US"
+   "US",
+   "CN"
   ],
-  "cat": "cb",
-  "imp": "high"
+  "cat": "er",
+  "imp": "medium"
  },
  {
-  "title": "Congress overrides Trump’s Epstein bill veto",
-  "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
+  "title": "Burnham defends plan to scrap House of Lords",
+  "link": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
   "source": "Financial Times",
-  "date": "2026-12-17T19:30:26+00:00",
-  "desc": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
+  "date": "2026-12-18T09:59:51+00:00",
+  "desc": "Prime minister says new senate would be ‘halfway house’ before a fully elected upper chamber",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-  "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-  "source": "CNBC",
-  "date": "2026-12-17T19:27:45+00:00",
-  "desc": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+  "title": "Stock Market Today: Micron Guidance Disappoints, Denting Momentum Behind Stocks",
+  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-18T09:49:04+00:00",
+  "desc": "Outlook revived worries AI boom may be peaking",
+  "ccs": [],
+  "cat": "er",
+  "imp": "medium"
+ },
+ {
+  "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+  "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-18T09:07:00+00:00",
+  "desc": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
   "ccs": [
    "US"
+  ],
+  "cat": "er",
+  "imp": "medium"
+ },
+ {
+  "title": "El precio del Bitcoin hoy, 18 de diciembre: el Bitcoin no logra mantener los 45.000 dólares",
+  "link": "https://www.expansion.com/mercados/bitcoin/2026/12/18/precio-bitcoin-hoy-18-diciembre-bitcoin-logra-mantener-45-000-dolares.html",
+  "source": "Expansión",
+  "date": "2026-12-18T08:49:20+00:00",
+  "desc": "Desciende el precio del bitcoin hoy 18 de diciembre y se queda en 44.747,07 dólares. Leer",
+  "ccs": [],
+  "cat": "fx",
+  "imp": "medium"
+ },
+ {
+  "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+  "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+  "source": "CNBC",
+  "date": "2026-12-18T07:24:26+00:00",
+  "desc": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Momentum vs volatility vs fundamentals",
+  "link": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-18T06:30:02+00:00",
+  "desc": "Plus, the BoE’s real inflation target",
+  "ccs": [
+   "GB"
   ],
   "cat": "cb",
   "imp": "medium"
  },
  {
-  "title": "Nvidia options did something interesting during Lutnick's testimony",
-  "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-  "source": "CNBC",
-  "date": "2026-12-17T19:19:18+00:00",
-  "desc": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
+  "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
+  "link": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-18T05:00:23+00:00",
+  "desc": "There is an ideological contest over the technology that threatens to hobble international co-operation",
+  "ccs": [],
+  "cat": "cm",
+  "imp": "medium"
+ },
+ {
+  "title": "Young people’s mental health is improving — why?",
+  "link": "https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-18T05:00:22+00:00",
+  "desc": "There are many theories but few are a neat fit for the evidence",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "FTAV’s big Xmas charts quiz",
+  "link": "https://www.ft.com/content/40a3feb8-f254-4c40-8e00-074feba654d1",
+  "source": "Financial Times",
+  "date": "2026-12-18T05:00:13+00:00",
+  "desc": "Get plotto",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Anthropic debates whether AI chatbot might deserve rights",
+  "link": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-18T05:00:04+00:00",
+  "desc": "Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
+  "link": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-18T02:08:00+00:00",
+  "desc": "Howard Lutnick’s former firm has transformed itself and boosted its revenue, but now faces congressional scrutiny.",
+  "ccs": [],
+  "cat": "bd",
+  "imp": "high"
+ },
+ {
+  "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+  "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-18T02:00:00+00:00",
+  "desc": "Ursula Andress’s $21 million fortune disappeared into a web of Swiss bank accounts, fine art and obscure African ventures.",
+  "ccs": [
+   "CH"
+  ],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+  "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-18T01:45:00+00:00",
+  "desc": "“I cannot get my head around spending.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
+  "link": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-18T01:30:36+00:00",
+  "desc": "Howard Lutnick lashes out at Scott Bessent as Republicans join effort to overturn president’s veto of Epstein bill",
   "ccs": [],
   "cat": "gp",
   "imp": "high"
  },
  {
-  "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-  "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-  "source": "CNBC",
-  "date": "2026-12-17T19:15:04+00:00",
-  "desc": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
-  "link": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
+  "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+  "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-17T19:15:00+00:00",
-  "desc": "Companies will have to beef up their defenses against cybersecurity attacks, favoring big names in the space.",
+  "date": "2026-12-18T01:07:00+00:00",
+  "desc": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
   "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
-  "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-17T18:26:00+00:00",
-  "desc": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-  "ccs": [
-   "IT"
-  ],
-  "cat": "fx",
+  "cat": "er",
   "imp": "medium"
  },
  {
-  "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
-  "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-17T18:19:59+00:00",
-  "desc": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+  "title": "Lagarde aconseja a De Cos “dormir” antes de la tormenta",
+  "link": "https://www.expansion.com/mercados/2026/12/18/lagarde-aconseja-cos-dormir-tormenta.html",
+  "source": "Expansión",
+  "date": "2026-12-18T00:48:55+00:00",
+  "desc": "Pablo Hernández de Cos recogerá en febrero el testigo de un Banco Central Europeo (BCE) que se encuentra en plena batalla por estabilizar la inflación, algo que no logra desde marzo por el estallido de la guerra en Orien",
   "ccs": [],
+  "cat": "cb",
+  "imp": "high"
+ },
+ {
+  "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+  "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-18T00:16:00+00:00",
+  "desc": "Attackers appeared to largely be seeking intelligence on the U.S. financial system, people familiar with the matter said.",
+  "ccs": [
+   "US",
+   "CN"
+  ],
   "cat": "tc",
   "imp": "medium"
  },
@@ -153,325 +287,182 @@
   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-17T18:15:00+00:00",
+  "date": "2026-12-18T00:00:00+00:00",
   "desc": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
   "ccs": [],
   "cat": "rg",
   "imp": "medium"
  },
  {
-  "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
-  "link": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+  "title": "Dos dividendos para cazar rápido",
+  "link": "https://www.expansion.com/inversion/2026/12/18/dos-dividendos-cazar-rapido.html",
+  "source": "Expansión",
+  "date": "2026-12-17T23:43:19+00:00",
+  "desc": "Dos cotizadas españolas pagan dividendo en las dos próximas semana. Hoy es el último día para comprar acciones de una de ellas con derecho a cobrar el dividendo y la próxima semana se acaba el plazo para adquirir títulos",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+  "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
   "source": "CNBC",
-  "date": "2026-12-17T18:10:00+00:00",
-  "desc": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
-  "ccs": [
-   "US",
-   "DE"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-  "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-  "source": "CNBC",
-  "date": "2026-12-17T18:01:52+00:00",
-  "desc": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+  "date": "2026-12-17T23:33:36+00:00",
+  "desc": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
   "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-  "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-17T18:01:00+00:00",
-  "desc": "“I cannot get my head around spending.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-  "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-17T18:01:00+00:00",
-  "desc": "It’s an early signal that the personalized vaccine may work in other types of cancer besides melanoma.",
-  "ccs": [],
-  "cat": "er",
+  "cat": "rg",
   "imp": "medium"
  },
  {
-  "title": "Wall Street crea una cadena de producción para las demandas por daños",
-  "link": "https://www.expansion.com/economia/financial-times/2026/12/17/wall-street-crea-cadena-produccion-demandas-danos.html",
+  "title": "Cómo actuar en Bolsa frente a la ola de ciberataques",
+  "link": "https://www.expansion.com/mercados/2026/12/18/actuar-bolsa-frente-ola-ciberataques.html",
   "source": "Expansión",
-  "date": "2026-12-17T17:50:10+00:00",
-  "desc": "Los bufetes de abogados no pueden recurrir a las salidas a Bolsa para captar capital nuevo, pero la ‘start up’ de IA Atticor ha encontrado una solución intrigante. Leer",
-  "ccs": [
-   "US"
-  ],
+  "date": "2026-12-17T23:29:35+00:00",
+  "desc": "Las empresas víctimas de ciberataques sufren en Bolsa más por la magnitud y duración de la interrupción que por el ataque en sí. Leer",
+  "ccs": [],
   "cat": "eq",
   "imp": "low"
+ },
+ {
+  "title": "M&G aconseja girar desde la IA al ‘value’ europeo",
+  "link": "https://www.expansion.com/inversion/2026/12/18/m-g-aconseja-girar-ia-value-europeo.html",
+  "source": "Expansión",
+  "date": "2026-12-17T23:26:57+00:00",
+  "desc": "M&G se muestra muy selectiva en sus posiciones en Bolsa, bonos, mercados privados e inmobiliario para un 2027 que tilda de incierto. Leer",
+  "ccs": [],
+  "cat": "bd",
+  "imp": "medium"
  },
  {
   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-17T17:45:00+00:00",
+  "date": "2026-12-17T23:18:00+00:00",
   "desc": "“He’s promised to pay me back in full by the end of March.”",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "Nike is set to report earnings after the bell. Here's what to expect",
-  "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+  "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+  "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
   "source": "CNBC",
-  "date": "2026-12-17T17:00:01+00:00",
-  "desc": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
-  "ccs": [],
-  "cat": "er",
-  "imp": "medium"
- },
- {
-  "title": "ECB raises interest rates a quarter point to 2.75%",
-  "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-17T16:47:17+00:00",
-  "desc": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
-  "ccs": [],
-  "cat": "cb",
-  "imp": "medium"
- },
- {
-  "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-  "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-17T16:28:00+00:00",
-  "desc": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "How to protect your money and data from AI threats — and prepare for outages",
-  "link": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-  "source": "CNBC",
-  "date": "2026-12-17T16:26:22+00:00",
-  "desc": "Cybersecurity experts say a few simple steps can help protect your money if hackers strike. Start by securing your accounts and keeping some cash on hand.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-  "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-  "source": "CNBC",
-  "date": "2026-12-17T16:17:21+00:00",
-  "desc": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Palace seeks assurances over Burnham plan to replace House of Lords",
-  "link": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-17T15:36:40+00:00",
-  "desc": "Proposal to overhaul upper chamber has sparked major constitutional row",
+  "date": "2026-12-17T23:15:12+00:00",
+  "desc": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "New York City Council votes on delivery bill Amazon has fought for months",
+  "title": "El número 1 del dividendo dará las campanadas con un pago de 80 millones de euros",
+  "link": "https://www.expansion.com/inversion/2026/12/18/numero-1-dividendo-dara-campanadas-pago-80-millones-euros.html",
+  "source": "Expansión",
+  "date": "2026-12-17T23:11:26+00:00",
+  "desc": "La compañía de la Bolsa española con mayor rentabilidad por dividendo, del 13,7% para 2027, es una clara opción de inversión para todas las firmas. El próximo 31 de diciembre realizará el primero de los tres pagos que ab",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+  "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-17T23:11:00+00:00",
+  "desc": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Tresmares Capital, la gestora de Santander que busca las pymes campeonas del futuro",
+  "link": "https://www.expansion.com/mercados/fondos/2026/12/18/tresmares-capital-gestora-santander-busca-pymes-campeonas-futuro.html",
+  "source": "Expansión",
+  "date": "2026-12-17T23:09:25+00:00",
+  "desc": "La firma fundada en 2019 por Borja Oyarzábal y Borja Pérez Arauna cuenta con unos activos bajo gestión de 4.000 millones de euros entre sus tres estrategias: fondos de ‘private equity’, de deuda privada y de fondos. Leer",
+  "ccs": [
+   "ES"
+  ],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "Las subidas de tipos dejan en pérdidas al fondo de Diego Megía, dueño de Estudiantes",
+  "link": "https://www.expansion.com/mercados/2026/12/18/subidas-tipos-dejan-perdidas-fondo-diego-megia-dueno-estudiantes.html",
+  "source": "Expansión",
+  "date": "2026-12-17T23:08:55+00:00",
+  "desc": "Leer",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+  "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-17T23:07:00+00:00",
+  "desc": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+  "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+  "source": "CNBC",
+  "date": "2026-12-17T22:15:31+00:00",
+  "desc": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+  "ccs": [],
+  "cat": "er",
+  "imp": "medium"
+ },
+ {
+  "title": "Tech Stocks Soar as Investors Rush Back in to AI",
+  "link": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-17T21:44:00+00:00",
+  "desc": "The Nasdaq jumps 4.1%, wrapping up its best two-day stretch of the year.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "tc",
+  "imp": "high"
+ },
+ {
+  "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+  "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+  "source": "CNBC",
+  "date": "2026-12-17T21:40:31+00:00",
+  "desc": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "NYC Council passes delivery bill that targets Amazon’s package network",
   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
   "source": "CNBC",
-  "date": "2026-12-17T14:39:23+00:00",
+  "date": "2026-12-17T21:33:21+00:00",
   "desc": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-  "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-  "source": "CNBC Markets",
-  "date": "2026-12-17T14:30:01+00:00",
-  "desc": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-  "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-  "source": "CNBC Markets",
-  "date": "2026-12-17T13:51:23+00:00",
-  "desc": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+  "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+  "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+  "source": "CNBC",
+  "date": "2026-12-17T21:15:30+00:00",
+  "desc": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
   "ccs": [],
   "cat": "gp",
   "imp": "high"
  },
  {
-  "title": "AI’s new model: Breaking windows and then getting paid to fix them",
-  "link": "https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-17T13:49:19+00:00",
-  "desc": "The cost of defending against proliferating cyber threats will eat into the tech’s much trumpeted economic gains",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Bankinter da un potencial del 30% a la Bolsa americana y del 18% a España",
-  "link": "https://www.expansion.com/inversion/2026/12/17/bankinter-da-potencial-30-bolsa-americana-18-espana.html",
-  "source": "Expansión",
-  "date": "2026-12-17T13:48:21+00:00",
-  "desc": "El departamento de análisis del banco destaca tres razones para ser optimistas con las bolsas en 2027. Las atractivas valoraciones tras las caídas de los últimos meses, el crecimiento de los beneficios y riesgos a la baj",
-  "ccs": [
-   "ES"
-  ],
-  "cat": "er",
-  "imp": "medium"
- },
- {
-  "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
-  "link": "https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-17T13:00:00+00:00",
-  "desc": "At the $1.4 trillion asset manager, nobody says no when President Jon Gray casts them in a sports-themed holiday spectacle.",
-  "ccs": [],
-  "cat": "ma",
-  "imp": "medium"
- },
- {
-  "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
-  "link": "https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-17T13:00:00+00:00",
-  "desc": "Canadian bank is launching a US prime brokerage and has poached senior bankers from rivals",
-  "ccs": [
-   "US"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Euríbor hoy, 17 de diciembre: El euríbor diario incrementa de nuevo y supera el 3,33%",
-  "link": "https://www.expansion.com/mercados/euribor/2026/12/17/euribor-hoy-17-diciembre-euribor-diario-incrementa-nuevo-supera-3-33.html",
-  "source": "Expansión",
-  "date": "2026-12-17T11:59:08+00:00",
-  "desc": "Tras la subida del Euríbor diario, la media mensual se sitúa en el 3,314% en diciembre, lo que supone un descenso de 0,000 puntos respecto al dato del día anterior. Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "We’re Watching the Wrong Stock Market Target",
-  "link": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-17T11:16:00+00:00",
-  "desc": "Plus, can Micron keep it going?",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "EU fines TikTok almost €2bn for being too addictive",
-  "link": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-17T11:00:07+00:00",
-  "desc": "Brussels levies highest digital penalty yet and orders changes to app’s infinite scroll and autoplay functions",
-  "ccs": [],
-  "cat": "rg",
-  "imp": "medium"
- },
- {
-  "title": "The Search for Value in the Stock Market Has Become Really Weird",
-  "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-17T10:30:00+00:00",
-  "desc": "This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
-  "link": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-17T10:30:00+00:00",
-  "desc": "Inflation-protected securities are assuming prices come back in line with the Fed’s target.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cb",
-  "imp": "medium"
- },
- {
-  "title": "El precio del Bitcoin hoy, 17 de diciembre: el Bitcoin no consigue remontar la caída",
-  "link": "https://www.expansion.com/mercados/bitcoin/2026/12/17/precio-bitcoin-hoy-17-diciembre-bitcoin-consigue-remontar-caida.html",
-  "source": "Expansión",
-  "date": "2026-12-17T10:11:28+00:00",
-  "desc": "Desciende el precio del bitcoin hoy 17 de diciembre y se queda en 45.083,51 dólares. Leer",
-  "ccs": [],
-  "cat": "fx",
-  "imp": "medium"
- },
- {
-  "title": "Stock Market Today: Nasdaq Jumps 4% on Tech Optimism",
-  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-17T09:48:10+00:00",
-  "desc": "Dow, S&P 500 also rise after flurry of chip deals restore some optimism in the tech sector",
-  "ccs": [
-   "US"
-  ],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-  "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-  "source": "CNBC Markets",
-  "date": "2026-12-17T05:07:40+00:00",
-  "desc": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-  "ccs": [],
-  "cat": "bd",
-  "imp": "medium"
- },
- {
-  "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
-  "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-17T05:00:16+00:00",
-  "desc": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
-  "ccs": [
-   "GB"
-  ],
-  "cat": "rg",
-  "imp": "high"
- },
- {
-  "title": "Sergey Brin’s remaking of Google",
-  "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-17T05:00:09+00:00",
-  "desc": "The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "El consejero delegado de Panza Capital, Gustavo Trillo, sale de la gestora",
-  "link": "https://www.expansion.com/mercados/2026/12/17/consejero-delegado-panza-capital-gustavo-trillo-sale-gestora.html",
-  "source": "Expansión",
-  "date": "2026-12-17T00:47:10+00:00",
-  "desc": "Gustavo Trillo, fundador y CEO de Panza Capital, deja la gestora de fondos, que administra un patrimonio valorado en 220 millones de euros. Leer",
+  "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+  "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+  "source": "CNBC",
+  "date": "2026-12-17T20:56:22+00:00",
+  "desc": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
