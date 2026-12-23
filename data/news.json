@@ -1,59 +1,279 @@
 [
  {
-  "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
-  "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+  "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+  "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-23T12:36:00+00:00",
-  "desc": "The health insurer’s stock has soared 65% so far this year. Will 2027 be another banner year?",
+  "date": "2026-12-23T21:22:00+00:00",
+  "desc": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+  "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+  "source": "CNBC",
+  "date": "2026-12-23T21:17:19+00:00",
+  "desc": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+  "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+  "source": "CNBC",
+  "date": "2026-12-23T21:15:48+00:00",
+  "desc": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+  "ccs": [
+   "US",
+   "CN"
+  ],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "US and China agree 6-month extension to trade truce",
+  "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-23T21:04:43+00:00",
+  "desc": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
+  "ccs": [
+   "US",
+   "CN"
+  ],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+  "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-23T21:04:00+00:00",
+  "desc": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
   "ccs": [],
   "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+  "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+  "source": "CNBC",
+  "date": "2026-12-23T21:02:02+00:00",
+  "desc": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "cb",
   "imp": "high"
  },
  {
-  "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-  "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+  "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+  "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-23T12:31:00+00:00",
-  "desc": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "rg",
+  "date": "2026-12-23T21:00:00+00:00",
+  "desc": "“If they can afford a $1,000 dog, they don’t need my help.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+  "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-23T20:54:00+00:00",
+  "desc": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+  "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+  "source": "CNBC",
+  "date": "2026-12-23T20:36:29+00:00",
+  "desc": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+  "ccs": [],
+  "cat": "cm",
+  "imp": "high"
+ },
+ {
+  "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+  "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+  "source": "CNBC",
+  "date": "2026-12-23T20:22:45+00:00",
+  "desc": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+  "ccs": [],
+  "cat": "gp",
   "imp": "medium"
  },
  {
-  "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-  "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+  "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
+  "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-23T12:20:00+00:00",
-  "desc": "With exports to Asia  of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S.  is good news for the California-headquartered chip designer.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "er",
+  "date": "2026-12-23T20:21:00+00:00",
+  "desc": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
+  "ccs": [],
+  "cat": "tc",
   "imp": "medium"
+ },
+ {
+  "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+  "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-23T19:51:00+00:00",
+  "desc": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+  "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-23T19:28:30+00:00",
+  "desc": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+  "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-23T19:16:00+00:00",
+  "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
  },
  {
   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-23T12:15:00+00:00",
+  "date": "2026-12-23T19:00:00+00:00",
   "desc": "“We’re both married, and over the decades we’ve raised children.”",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
-  "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+  "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+  "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-23T12:05:00+00:00",
-  "desc": "Plus, how China could respond to U.S. chip curbs, three undervalued dividend stocks and what’s next for Moderna after its stock saw a 745% rise in 2026 so far.",
+  "date": "2026-12-23T19:00:00+00:00",
+  "desc": "“Her employer does not offer any retirement plan.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+  "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-23T18:47:00+00:00",
+  "desc": "Protect yourself — and your family members — and limit any damage.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Su consumo compulsivo de contenidos es el arma secreta de las grandes tecnológicas para maximizar sus beneficios",
+  "link": "https://www.expansion.com/economia/financial-times/2026/12/23/consumo-compulsivo-contenidos-arma-secreta-grandes-tecnologicas-maximizar-beneficios.html",
+  "source": "Expansión",
+  "date": "2026-12-23T17:55:52+00:00",
+  "desc": "Las objeciones de Europa al ‘scroll infinito’ de TikTok apuntan a uno de los mecanismos más eficaces para mantener enganchados a los usuarios de las redes sociales. Leer",
+  "ccs": [],
+  "cat": "er",
+  "imp": "medium"
+ },
+ {
+  "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+  "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+  "source": "CNBC",
+  "date": "2026-12-23T17:54:37+00:00",
+  "desc": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+  "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+  "source": "CNBC",
+  "date": "2026-12-23T16:40:33+00:00",
+  "desc": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+  "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+  "source": "CNBC",
+  "date": "2026-12-23T16:04:16+00:00",
+  "desc": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
   "ccs": [
    "US",
    "CN"
   ],
   "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+  "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+  "source": "CNBC Markets",
+  "date": "2026-12-23T15:55:45+00:00",
+  "desc": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Republicans are losing faith in the economy under Trump, surveys show",
+  "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+  "source": "CNBC",
+  "date": "2026-12-23T15:03:18+00:00",
+  "desc": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+  "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+  "source": "CNBC",
+  "date": "2026-12-23T13:51:38+00:00",
+  "desc": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets",
+  "link": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-23T13:50:00+00:00",
+  "desc": "Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+  "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+  "source": "CNBC",
+  "date": "2026-12-23T13:15:02+00:00",
+  "desc": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+  "ccs": [],
+  "cat": "en_",
   "imp": "medium"
  },
  {
@@ -69,16 +289,6 @@
   "imp": "medium"
  },
  {
-  "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-  "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-  "source": "CNBC",
-  "date": "2026-12-23T12:00:01+00:00",
-  "desc": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
   "source": "CNBC",
@@ -86,18 +296,6 @@
   "desc": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
   "ccs": [],
   "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
-  "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-23T11:52:00+00:00",
-  "desc": "PJM Interconnection’s capacity auction for 2029 to 2030 came 16.3 gigawatts below its target for the period.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "bd",
   "imp": "medium"
  },
  {
@@ -111,38 +309,6 @@
   "imp": "medium"
  },
  {
-  "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-  "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-23T11:19:00+00:00",
-  "desc": "",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-  "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-23T11:16:00+00:00",
-  "desc": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days and the trading day before were removed.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cb",
-  "imp": "medium"
- },
- {
-  "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-  "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-23T11:15:00+00:00",
-  "desc": "“Her employer does not offer any retirement plan.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
   "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
   "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
   "source": "Financial Times",
@@ -150,16 +316,6 @@
   "desc": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
   "ccs": [],
   "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-  "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-23T10:58:00+00:00",
-  "desc": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and c",
-  "ccs": [],
-  "cat": "er",
   "imp": "medium"
  },
  {
@@ -183,38 +339,14 @@
   "imp": "medium"
  },
  {
-  "title": "Treasury yields are little changed ahead of PCE inflation data",
-  "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-  "source": "CNBC",
-  "date": "2026-12-23T10:06:04+00:00",
-  "desc": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cb",
-  "imp": "high"
- },
- {
-  "title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Chip Bill",
+  "title": "Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
   "source": "WSJ Markets",
   "date": "2026-12-23T09:52:56+00:00",
-  "desc": "Oil drops after president says no immediate Iran strikes planned; investors await Fed's preferred inflation gauge",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cb",
-  "imp": "medium"
- },
- {
-  "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-  "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-  "source": "CNBC",
-  "date": "2026-12-23T09:44:20+00:00",
-  "desc": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
+  "desc": "PCE inflation comes in slightly higher than expected",
   "ccs": [],
-  "cat": "gp",
-  "imp": "high"
+  "cat": "inf",
+  "imp": "medium"
  },
  {
   "title": "Ganadores y perdedores en el mercado bursátil de 2026",
@@ -224,16 +356,6 @@
   "desc": "Las empresas de chips de memoria, las refinerías estadounidenses y Moderna despuntaron, mientras que el sector europeo del lujo y los fabricantes de automóviles fueron los grandes perjudicados. Leer",
   "ccs": [],
   "cat": "rg",
-  "imp": "medium"
- },
- {
-  "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-  "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-  "source": "CNBC",
-  "date": "2026-12-23T08:46:15+00:00",
-  "desc": "The chip giant has been given the nickname the \"central bank of AI.\"",
-  "ccs": [],
-  "cat": "cb",
   "imp": "medium"
  },
  {
@@ -247,56 +369,14 @@
   "imp": "medium"
  },
  {
-  "title": "The stock market winners and losers of 2026",
-  "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+  "title": "Why it takes 36 months to build a Patriot interceptor",
+  "link": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
   "source": "Financial Times",
-  "date": "2026-12-23T05:00:13+00:00",
-  "desc": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
-  "ccs": [],
-  "cat": "rg",
-  "imp": "medium"
- },
- {
-  "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
-  "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-23T05:00:03+00:00",
-  "desc": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "high"
- },
- {
-  "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-  "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-  "source": "CNBC",
-  "date": "2026-12-23T04:45:19+00:00",
-  "desc": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Trump says 'no immediate plan' for new military action against Iran",
-  "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-  "source": "CNBC",
-  "date": "2026-12-23T03:11:07+00:00",
-  "desc": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+  "date": "2026-12-23T05:00:04+00:00",
+  "desc": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
   "ccs": [],
   "cat": "gp",
-  "imp": "medium"
- },
- {
-  "title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
-  "link": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
-  "source": "WSJ Markets",
-  "date": "2026-12-23T03:00:00+00:00",
-  "desc": "Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "tc",
-  "imp": "medium"
+  "imp": "high"
  },
  {
   "title": "Clint Eastwood, actor and director, 1930-2026",
@@ -388,39 +468,6 @@
   "imp": "medium"
  },
  {
-  "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-  "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-  "source": "CNBC",
-  "date": "2026-12-23T00:08:53+00:00",
-  "desc": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-  "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-  "source": "CNBC",
-  "date": "2026-12-22T23:56:51+00:00",
-  "desc": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-  "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-  "source": "CNBC",
-  "date": "2026-12-22T22:38:03+00:00",
-  "desc": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-  "ccs": [
-   "US",
-   "CN"
-  ],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
   "title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
   "link": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
   "source": "WSJ Markets",
@@ -431,59 +478,5 @@
   ],
   "cat": "gp",
   "imp": "high"
- },
- {
-  "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-  "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-22T19:00:15+00:00",
-  "desc": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia",
-  "link": "https://www.expansion.com/economia/financial-times/2026/12/22/accionistas-oportunidad-evitar-escandalos-nvidia.html",
-  "source": "Expansión",
-  "date": "2026-12-22T18:31:50+00:00",
-  "desc": "Para acabar con la tradicional veneración que el mundo empresarial estadounidense profesa a los consejeros delegados todopoderosos, hace falta una supervisión real por parte de los inversores, y no simples palabras contu",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-  "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-  "source": "CNBC",
-  "date": "2026-12-22T18:18:48+00:00",
-  "desc": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "bd",
-  "imp": "medium"
- },
- {
-  "title": "2026 was a year of extremes",
-  "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-22T18:04:47+00:00",
-  "desc": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "El euro se encamina hacia su mayor caída anual en más de una década",
-  "link": "https://www.expansion.com/economia/financial-times/2026/12/22/euro-encamina-mayor-caida-anual-decada.html",
-  "source": "Expansión",
-  "date": "2026-12-22T17:38:00+00:00",
-  "desc": "Las fuertes ventas de bonos franceses y los altos precios de la energía han contribuido a borrar la mayor parte de las ganancias acumuladas por la moneda única el año pasado. Leer",
-  "ccs": [
-   "FR"
-  ],
-  "cat": "bd",
-  "imp": "medium"
  }
 ]
