@@ -1,20 +1,178 @@
 [
  {
+  "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+  "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-31T21:31:54+00:00",
+  "desc": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+  "ccs": [
+   "US"
+  ],
+  "cat": "bd",
+  "imp": "medium"
+ },
+ {
+  "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+  "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+  "source": "CNBC",
+  "date": "2026-12-31T21:18:51+00:00",
+  "desc": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+  "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+  "source": "CNBC",
+  "date": "2026-12-31T21:18:13+00:00",
+  "desc": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+  "ccs": [],
+  "cat": "ma",
+  "imp": "medium"
+ },
+ {
+  "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+  "link": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
+  "source": "WSJ Markets",
+  "date": "2026-12-31T21:18:00+00:00",
+  "desc": "Oil’s global benchmark price ends up 48% for the year, as Nasdaq closes more than 11% lower than its October high.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "en_",
+  "imp": "medium"
+ },
+ {
+  "title": "US stocks post slim gains in worst year since 2022",
+  "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-31T21:03:17+00:00",
+  "desc": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
+  "ccs": [
+   "US"
+  ],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
   "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-31T13:30:00+00:00",
+  "date": "2026-12-31T20:59:00+00:00",
   "desc": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
-  "title": "Nike: Just buy it — for less, says Mike Khouw",
-  "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+  "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+  "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-31T20:35:00+00:00",
+  "desc": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Copper surges after Trump imposes new tariff",
+  "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-31T20:31:21+00:00",
+  "desc": "15% levy on refined metal imports due to take effect from January 1",
+  "ccs": [],
+  "cat": "cm",
+  "imp": "high"
+ },
+ {
+  "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+  "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
   "source": "CNBC",
-  "date": "2026-12-31T13:28:05+00:00",
-  "desc": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
+  "date": "2026-12-31T20:07:56+00:00",
+  "desc": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+  "ccs": [],
+  "cat": "en_",
+  "imp": "medium"
+ },
+ {
+  "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+  "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-31T20:00:00+00:00",
+  "desc": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+  "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+  "source": "CNBC",
+  "date": "2026-12-31T19:21:31+00:00",
+  "desc": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+  "ccs": [
+   "US"
+  ],
+  "cat": "cm",
+  "imp": "medium"
+ },
+ {
+  "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+  "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-31T19:21:00+00:00",
+  "desc": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+  "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-31T18:43:00+00:00",
+  "desc": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+  "ccs": [],
+  "cat": "bd",
+  "imp": "high"
+ },
+ {
+  "title": "How the stock market has been transformed heading into 2027",
+  "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-31T18:16:00+00:00",
+  "desc": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+  "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-31T18:15:00+00:00",
+  "desc": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+  "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+  "source": "CNBC",
+  "date": "2026-12-31T18:06:35+00:00",
+  "desc": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
+  "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+  "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2026-12-31T18:01:00+00:00",
+  "desc": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
@@ -23,7 +181,7 @@
   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-31T13:15:00+00:00",
+  "date": "2026-12-31T18:00:00+00:00",
   "desc": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
   "ccs": [
    "IT"
@@ -32,11 +190,96 @@
   "imp": "low"
  },
  {
-  "title": "My financial planner is targeting a 12% return in my 60s. Is that realistic?",
-  "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+  "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+  "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2026-12-31T13:15:00+00:00",
-  "desc": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+  "date": "2026-12-31T17:57:00+00:00",
+  "desc": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+  "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+  "source": "CNBC",
+  "date": "2026-12-31T17:45:33+00:00",
+  "desc": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+  "ccs": [
+   "SA"
+  ],
+  "cat": "en_",
+  "imp": "medium"
+ },
+ {
+  "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+  "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+  "source": "CNBC",
+  "date": "2026-12-31T17:37:44+00:00",
+  "desc": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+  "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-31T17:32:38+00:00",
+  "desc": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+  "ccs": [],
+  "cat": "ma",
+  "imp": "medium"
+ },
+ {
+  "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+  "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+  "source": "CNBC",
+  "date": "2026-12-31T17:03:21+00:00",
+  "desc": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+  "ccs": [
+   "US",
+   "CN"
+  ],
+  "cat": "gp",
+  "imp": "medium"
+ },
+ {
+  "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+  "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+  "source": "CNBC",
+  "date": "2026-12-31T16:20:58+00:00",
+  "desc": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Las mejores y peores inversiones de 2026",
+  "link": "https://www.expansion.com/mercados/2026/12/31/mejores-peores-inversiones-2026.html",
+  "source": "Expansión",
+  "date": "2026-12-31T15:45:35+00:00",
+  "desc": "Los mercados despiden un 2026 positivo para la Bolsa, a pesar de todas las turbulencias desatadas por las subidas de tipos, la geopolítica y la volatilidad extrema en las inversiones ligadas a la IA. El dólar y el petról",
+  "ccs": [],
+  "cat": "fx",
+  "imp": "medium"
+ },
+ {
+  "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+  "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+  "source": "CNBC",
+  "date": "2026-12-31T15:23:57+00:00",
+  "desc": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Nike: Just buy it — for less, says Mike Khouw",
+  "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+  "source": "CNBC",
+  "date": "2026-12-31T13:28:05+00:00",
+  "desc": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
@@ -54,28 +297,6 @@
   "imp": "low"
  },
  {
-  "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-  "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-  "source": "CNBC",
-  "date": "2026-12-31T13:11:15+00:00",
-  "desc": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cm",
-  "imp": "high"
- },
- {
-  "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-  "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-  "source": "CNBC",
-  "date": "2026-12-31T13:02:21+00:00",
-  "desc": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-  "ccs": [],
-  "cat": "en_",
-  "imp": "medium"
- },
- {
   "title": "My top 10 investing ‘duhs’ of 2026",
   "link": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
   "source": "Financial Times",
@@ -86,118 +307,15 @@
   "imp": "low"
  },
  {
-  "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
-  "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T12:48:00+00:00",
-  "desc": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
-  "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T12:31:00+00:00",
-  "desc": "Why I’m buying overlooked companies that benefit from AI-powered trading",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
-  "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T12:31:00+00:00",
-  "desc": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
-  "ccs": [
-   "US"
-  ],
-  "cat": "bd",
-  "imp": "high"
- },
- {
-  "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
-  "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T12:30:00+00:00",
-  "desc": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage last?",
-  "ccs": [
-   "US"
-  ],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
-  "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-  "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-  "source": "CNBC",
-  "date": "2026-12-31T12:27:24+00:00",
-  "desc": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-  "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T12:15:00+00:00",
-  "desc": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Oil rises as Trump considers new strikes on Iran",
-  "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+  "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+  "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
   "source": "Financial Times",
-  "date": "2026-12-31T12:02:30+00:00",
-  "desc": "US president is weighing military action but has yet to make a final decision",
-  "ccs": [],
-  "cat": "en_",
-  "imp": "medium"
- },
- {
-  "title": "Happy families make better businesses",
-  "link": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-31T12:00:08+00:00",
-  "desc": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "You may qualify for more student loan assistance at work in 2027. Here's how",
-  "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-  "source": "CNBC",
-  "date": "2026-12-31T12:00:01+00:00",
-  "desc": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-  "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T12:00:00+00:00",
-  "desc": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
+  "date": "2026-12-31T11:00:07+00:00",
+  "desc": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
   "ccs": [
-   "US"
+   "US",
+   "SA"
   ],
-  "cat": "er",
-  "imp": "medium"
- },
- {
-  "title": "Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-  "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T11:49:00+00:00",
-  "desc": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
-  "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
@@ -212,24 +330,16 @@
   "imp": "medium"
  },
  {
-  "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+  "title": "Stock Market Today: Oil, Treasury Yields Jump on Prospect of Attack on Iran",
   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
   "source": "WSJ Markets",
   "date": "2026-12-31T10:06:36+00:00",
-  "desc": "Stocks set to fall on final session of year",
-  "ccs": [],
-  "cat": "en_",
+  "desc": "Copper rises on tariff announcement; stocks retreat in final session of year",
+  "ccs": [
+   "US"
+  ],
+  "cat": "bd",
   "imp": "medium"
- },
- {
-  "title": "Copper surges after Trump imposes new tariff",
-  "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-31T09:49:40+00:00",
-  "desc": "15% levy on refined metal to take effect in January",
-  "ccs": [],
-  "cat": "cm",
-  "imp": "high"
  },
  {
   "title": "El petróleo se dispara ante una posible escalada entre EEUU e Irán",
@@ -254,26 +364,13 @@
   "imp": "low"
  },
  {
-  "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-  "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-  "source": "CNBC",
-  "date": "2026-12-31T06:00:01+00:00",
-  "desc": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+  "title": "Test your knowledge of this year’s biggest corporate stories",
+  "link": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2026-12-31T05:00:28+00:00",
+  "desc": "It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?",
   "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-  "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-  "source": "CNBC",
-  "date": "2026-12-31T05:39:43+00:00",
-  "desc": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-  "ccs": [
-   "US",
-   "CN"
-  ],
-  "cat": "gp",
+  "cat": "en_",
   "imp": "medium"
  },
  {
@@ -292,29 +389,6 @@
   "source": "Financial Times",
   "date": "2026-12-31T05:00:19+00:00",
   "desc": "Blue-collar Democrats are taking on Washington",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Offshore wind developers threaten to cancel or delay European projects",
-  "link": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-31T05:00:19+00:00",
-  "desc": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs",
-  "ccs": [
-   "FR",
-   "KR"
-  ],
-  "cat": "eq",
-  "imp": "high"
- },
- {
-  "title": "Data centre developers pay up to win support from locals",
-  "link": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-31T05:00:19+00:00",
-  "desc": "Groups are increasingly offering cheques to households or bringing residents on payroll as advocates",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
@@ -404,83 +478,5 @@
   "ccs": [],
   "cat": "eq",
   "imp": "low"
- },
- {
-  "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-  "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-  "source": "CNBC",
-  "date": "2026-12-30T23:13:14+00:00",
-  "desc": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
-  "ccs": [
-   "CN"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "EEUU acapara el 71% de las salidas a Bolsa mundiales",
-  "link": "https://www.expansion.com/empresas/banca/2026/12/30/eeuu-acapara-71-salidas-bolsa-mundiales.html",
-  "source": "Expansión",
-  "date": "2026-12-30T22:45:36+00:00",
-  "desc": "Solo dos OPV en Estados Unidos multiplican por 11 la cuantía europea total. Anthropic y SpaceX disparan el volumen global, pero no logran que la recaudación de 2026 supere la de 2021. Leer",
-  "ccs": [
-   "US"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "US urges companies to accelerate efforts to upgrade encryption",
-  "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2026-12-30T22:27:46+00:00",
-  "desc": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "La Fed prevé nuevas subidas de tipos en el futuro, según las actas de su última reunión",
-  "link": "https://www.expansion.com/mercados/2026/12/30/fed-preve-nuevas-subidas-tipos-futuro-actas-ultima-reunion.html",
-  "source": "Expansión",
-  "date": "2026-12-30T21:05:49+00:00",
-  "desc": "La mayoría de los miembros de la Reserva Federal de Estados Unidos (Fed) prevé más subidas de tipos en el futuro, según las actas de la última reunión del Comité Federal de Mercado Abierto (FOMC) del organismo, publicada",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cb",
-  "imp": "medium"
- },
- {
-  "title": "Prediction market traders are split on rate outlook for 2027",
-  "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-  "source": "CNBC Markets",
-  "date": "2026-12-30T19:47:49+00:00",
-  "desc": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-  "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-  "source": "CNBC",
-  "date": "2026-12-30T19:43:41+00:00",
-  "desc": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-  "ccs": [
-   "US"
-  ],
-  "cat": "cb",
-  "imp": "high"
- },
- {
-  "title": "Google says the Gemini hack was material. It hasn’t said why",
-  "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-  "source": "CNBC",
-  "date": "2026-12-30T18:24:15+00:00",
-  "desc": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-  "ccs": [],
-  "cat": "rg",
-  "imp": "medium"
  }
 ]
