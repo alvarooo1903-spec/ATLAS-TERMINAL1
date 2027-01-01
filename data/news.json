@@ -1,31 +1,114 @@
 [
  {
-  "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-  "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2027-01-01T13:15:00+00:00",
-  "desc": "“I don’t like the idea of him being retired while I’m still working.”",
-  "ccs": [
-   "JP"
-  ],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-  "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2027-01-01T12:16:00+00:00",
-  "desc": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+  "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+  "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2027-01-01T21:57:45+00:00",
+  "desc": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
  },
  {
+  "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+  "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+  "source": "CNBC",
+  "date": "2027-01-01T21:01:48+00:00",
+  "desc": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+  "ccs": [
+   "US",
+   "GB"
+  ],
+  "cat": "gp",
+  "imp": "medium"
+ },
+ {
+  "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+  "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2027-01-01T20:30:00+00:00",
+  "desc": "“After we married, we both started saving for retirement.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+  "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2027-01-01T18:47:19+00:00",
+  "desc": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+  "ccs": [
+   "GB"
+  ],
+  "cat": "gp",
+  "imp": "medium"
+ },
+ {
+  "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+  "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2027-01-01T18:04:00+00:00",
+  "desc": "January can be a good time for investors to get healthy discounts on quality stocks",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+  "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2027-01-01T18:00:00+00:00",
+  "desc": "“She had unmonitored access to their entire estate but denied taking anything.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+  "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2027-01-01T17:45:00+00:00",
+  "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+  "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+  "source": "CNBC",
+  "date": "2027-01-01T17:22:10+00:00",
+  "desc": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+  "ccs": [],
+  "cat": "rg",
+  "imp": "medium"
+ },
+ {
+  "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+  "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2027-01-01T17:22:00+00:00",
+  "desc": "“This is a luxury problem, I know.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+  "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2027-01-01T17:15:00+00:00",
+  "desc": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2027-01-01T12:15:00+00:00",
+  "date": "2027-01-01T17:00:00+00:00",
   "desc": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
   "ccs": [
    "IT"
@@ -34,11 +117,81 @@
   "imp": "low"
  },
  {
+  "title": "Fallece el expresidente de la CNMV Julio Segura",
+  "link": "https://www.expansion.com/mercados/2027/01/01/fallece-expresidente-cnmv-julio-segura.html",
+  "source": "Expansión",
+  "date": "2027-01-01T16:44:49+00:00",
+  "desc": "Leer",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Fallece Julio Segura, expresidente de la CNMV",
+  "link": "https://www.expansion.com/mercados/2027/01/01/fallece-julio-segura-expresidente-cnmv.html",
+  "source": "Expansión",
+  "date": "2027-01-01T16:38:28+00:00",
+  "desc": "El que fuera consejero y presidente de la Comisión Nacional del Mercado de Valores (CNMV) entre 2006 y 2012, Julio Segura, ha fallecido, según ha publicado hoy el organismo en un mensaje difundido a través de su perfil o",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+  "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2027-01-01T16:01:00+00:00",
+  "desc": "“We’re both married, and over the decades we’ve raised children.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+  "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "date": "2027-01-01T16:00:00+00:00",
+  "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "high"
+ },
+ {
+  "title": "Hakeem Jeffries calls for pause of advanced AI models",
+  "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2027-01-01T15:45:08+00:00",
+  "desc": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+  "ccs": [],
+  "cat": "tc",
+  "imp": "medium"
+ },
+ {
   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
   "source": "MarketWatch",
-  "date": "2027-01-01T11:30:00+00:00",
+  "date": "2027-01-01T15:45:00+00:00",
   "desc": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+  "ccs": [],
+  "cat": "eq",
+  "imp": "low"
+ },
+ {
+  "title": "Trump, Cuba and a recipe for global conflict",
+  "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2027-01-01T14:19:19+00:00",
+  "desc": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "medium"
+ },
+ {
+  "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
+  "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2027-01-01T12:30:09+00:00",
+  "desc": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
@@ -64,41 +217,11 @@
   "imp": "low"
  },
  {
-  "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-  "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2027-01-01T11:00:09+00:00",
-  "desc": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "medium"
- },
- {
-  "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-  "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-  "source": "CNBC",
-  "date": "2027-01-01T11:00:01+00:00",
-  "desc": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-  "ccs": [],
-  "cat": "rg",
-  "imp": "medium"
- },
- {
   "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
   "link": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
   "source": "WSJ Markets",
   "date": "2027-01-01T10:30:00+00:00",
   "desc": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "10 wonderful walks around the world",
-  "link": "https://www.ft.com/content/906eddb5-fccb-4c3d-a3a9-3d966c316a1d",
-  "source": "Financial Times",
-  "date": "2027-01-01T09:30:08+00:00",
-  "desc": "Clara Baldock has done some of the most beautiful hikes on the planet. She shares her favourites",
   "ccs": [],
   "cat": "eq",
   "imp": "low"
@@ -126,6 +249,16 @@
   "imp": "low"
  },
  {
+  "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
+  "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "date": "2027-01-01T05:00:19+00:00",
+  "desc": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
+  "ccs": [],
+  "cat": "gp",
+  "imp": "medium"
+ },
+ {
   "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
   "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
   "source": "Financial Times",
@@ -134,36 +267,6 @@
   "ccs": [],
   "cat": "tc",
   "imp": "medium"
- },
- {
-  "title": "Did we misread the youth mental health crisis?",
-  "link": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2027-01-01T05:00:19+00:00",
-  "desc": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "high"
- },
- {
-  "title": "Kering chief’s comments could breach code of ethics, experts say",
-  "link": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2027-01-01T05:00:19+00:00",
-  "desc": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
-  "link": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2027-01-01T05:00:19+00:00",
-  "desc": "Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "high"
  },
  {
   "title": "The world in business for 2027",
@@ -188,26 +291,6 @@
   "imp": "high"
  },
  {
-  "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-  "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "date": "2027-01-01T03:19:36+00:00",
-  "desc": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
-  "ccs": [],
-  "cat": "gp",
-  "imp": "high"
- },
- {
-  "title": "Trump says ‘nothing imminent’ on Iran",
-  "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-  "source": "Financial Times",
-  "date": "2027-01-01T02:55:23+00:00",
-  "desc": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
-  "ccs": [],
-  "cat": "en_",
-  "imp": "medium"
- },
- {
   "title": "Trump hikes Canada auto tariffs to 35%",
   "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
   "source": "CNBC",
@@ -219,16 +302,6 @@
   ],
   "cat": "gp",
   "imp": "medium"
- },
- {
-  "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-  "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T23:07:00+00:00",
-  "desc": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
  },
  {
   "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
@@ -255,36 +328,6 @@
   "imp": "medium"
  },
  {
-  "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-  "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-  "source": "CNBC",
-  "date": "2026-12-31T21:18:13+00:00",
-  "desc": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-  "ccs": [],
-  "cat": "ma",
-  "imp": "medium"
- },
- {
-  "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-  "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T20:59:00+00:00",
-  "desc": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T20:35:00+00:00",
-  "desc": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
-  "ccs": [],
-  "cat": "tc",
-  "imp": "medium"
- },
- {
   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
   "source": "CNBC",
@@ -293,36 +336,6 @@
   "ccs": [],
   "cat": "en_",
   "imp": "medium"
- },
- {
-  "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-  "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T19:21:00+00:00",
-  "desc": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
- },
- {
-  "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-  "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T18:43:00+00:00",
-  "desc": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-  "ccs": [],
-  "cat": "bd",
-  "imp": "high"
- },
- {
-  "title": "How the stock market has been transformed heading into 2027",
-  "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "date": "2026-12-31T18:16:00+00:00",
-  "desc": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
  },
  {
   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -468,15 +481,5 @@
   ],
   "cat": "ma",
   "imp": "medium"
- },
- {
-  "title": "Diez valores españoles que viven su rally navideño",
-  "link": "https://www.expansion.com/inversion/2026/12/31/diez-valores-espanoles-viven-rally-navideno.html",
-  "source": "Expansión",
-  "date": "2026-12-31T00:10:47+00:00",
-  "desc": "La Bolsa española avanza tímidamente en diciembre, lejos del ansiado rally navideño. Sin embargo, hay valores que sí están viviendo una escalada que ha elevado sus cotizaciones entre un 11% y un 29,71%. Leer",
-  "ccs": [],
-  "cat": "eq",
-  "imp": "low"
  }
 ]
